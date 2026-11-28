@@ -2,7 +2,7 @@
 
 The shared Godot addon, Claude skills and templates for Churrinche Games: a portfolio of small, free, open-source, Argentine-themed Android games (each game is its own repo, Play app and itch.io page). Also home base for the portfolio's design.
 
-**Start here:** read [docs/superpowers/specs/2026-11-21-portfolio-design.md](docs/superpowers/specs/2026-11-21-portfolio-design.md). It has the intent, the brand, open source and donations, art direction, the stack, how code and skills are shared, the game catalog and the release process.
+**Start here:** read [docs/superpowers/specs/2026-11-21-portfolio-design.md](docs/superpowers/specs/2026-11-21-portfolio-design.md). It has the intent, the brand, open source and donations, art direction, the stack, how code and skills are shared, the game catalog and the release process. What's still open across the studio: [docs/studio-todo.md](docs/studio-todo.md).
 
 ## Repo
 
