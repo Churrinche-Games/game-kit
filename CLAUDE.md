@@ -6,9 +6,23 @@ The shared Godot addon, Claude skills and templates for Churrinche Games: a port
 
 ## Repo
 
-- Local git only, no remote. Pushing anywhere happens only when Juan says so. The future home is `github.com/churrinche-games/kit` (public).
-- Games vendor `addons/churrinche_kit` from a kit **tag** with the sync script, which also copies `.claude/skills/`. Every release is a semver tag; a breaking change bumps the major. Never move or delete a tag.
+- Public at `github.com/Churrinche-Games/game-kit`. Commit to `main`; push only when Juan says so, each time.
+- Games vendor `addons/churrinche_kit` from a kit **tag** with the sync script, which also copies `.claude/skills/`. Every release is a semver tag; a breaking change bumps the major. Never move or delete a tag; push tags explicitly (`git push origin <tag>`).
 - Games: each in `~/src/<game>`. `~/src/sudoku` is Bichoku's old web version; the Godot port is a new repo.
+
+## The studio (start sessions here)
+
+This repo is home base: work that spans repos starts here. Open items: [docs/studio-todo.md](docs/studio-todo.md).
+
+- Sibling repos, all public in the `Churrinche-Games` org:
+  - `~/src/bichoku`: Bichoku (on Google Play as `com.churrinche.bichoku`, and on itch.io at churrinche-games.itch.io/bichoku, web build only). Its release steps: `docs/release-checklist.md`.
+  - `~/src/churrinche-games.github.io`: the studio site (GitHub Pages; a push deploys it) and each game's privacy policy at `/<game>/privacy/`.
+  - `~/src/churrinche-github-profile`: the org's `.github` repo (`FUNDING.yml`, read org-wide).
+- Every Churrinche repo commits as `10248860+juansturla@users.noreply.github.com`; set it in a new repo before the first commit. No personal email in commits or anywhere public.
+- Studio contact: `churrinchegames@gmail.com`. Donations (itch.io builds and the site only, never Play): Cafecito, GitHub Sponsors, Ko-fi, itch.io pay-what-you-want; the links live in each game's `game_info.cfg` `[support]`, the kit template, the site and `FUNDING.yml`.
+- Play signing: upload key at `~/keys/churrinche-upload.jks` (alias `churrinche-upload`). Ask Juan for the password with a secret prompt (file delivery), pass it through the environment, and delete the file right after the build.
+- itch.io uploads go through butler (`~/.local/bin/butler`).
+- Juan approves designs but doesn't review implementation plans: write the plan, mention its path, then build.
 
 ## Environment
 
@@ -73,4 +87,4 @@ LICENSE, LICENSE-ART.md  MIT for code; CC BY-NC 4.0 for art and sound; name and 
 - Pin new dependencies to existing major versions; don't add a dependency when a few lines will do.
 - Keystores and passwords never enter the repo.
 - Never add co-author or AI attribution to commits or PRs.
-- Commit to `main`; push only when asked.
+- Commit to `main`; push only when asked (an earlier OK doesn't carry over).
