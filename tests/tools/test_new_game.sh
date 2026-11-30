@@ -22,6 +22,7 @@ g="$work/games/mi-juego"
 new_game --dir "$g" mi-juego "Mi Juego & Cía"; status=$?
 check test_creates_game '[ $status -eq 0 ] && [ -f "$g/project.godot" ]'
 check test_one_commit_clean_tree '[ "$(git -C "$g" rev-list --count HEAD)" = 1 ] && [ -z "$(git -C "$g" status --porcelain)" ] && [ "$(git -C "$g" branch --show-current)" = main ]'
+check test_commits_as_studio_noreply '[ "$(git -C "$g" log -1 --format=%ae)" = "10248860+juansturla@users.noreply.github.com" ] && [ "$(git -C "$g" config --local user.email)" = "10248860+juansturla@users.noreply.github.com" ]'
 check test_name_is_literal 'grep -qF "config/name=\"Mi Juego & Cía\"" "$g/project.godot"'
 check test_no_placeholders_left '! grep -rF "{{" "$g" --exclude-dir=.git --exclude-dir=addons --exclude-dir=.claude --exclude-dir=.godot'
 check test_kit_synced_from_latest_tag '[ "$(sed -n 1p "$g/addons/churrinche_kit/SYNCED_FROM")" = "$TAG" ] && [ -f "$g/.claude/skills/godot-testing/SKILL.md" ]'

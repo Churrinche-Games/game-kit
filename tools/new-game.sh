@@ -54,13 +54,14 @@ touch "$dir/docs/superpowers/specs/.gitkeep" "$dir/docs/superpowers/plans/.gitke
 chmod +x "$dir/tools/check.sh" "$dir/tools/export.sh"
 
 git -C "$dir" init -q -b main
+git -C "$dir" config user.email 10248860+juansturla@users.noreply.github.com
 KIT_DIR="$kit" bash "$kit/tools/sync-kit.sh" "$tag" "$dir" > /dev/null
 (cd "$dir" && bash tools/check.sh > /dev/null 2>&1) || {
   (cd "$dir" && bash tools/check.sh) >&2 || true
   die "the new game's tools/check.sh failed"
 }
 git -C "$dir" add -A
-git -C "$dir" commit -q -m "Create $name from Churrinche kit $tag"
+env -u GIT_AUTHOR_EMAIL -u GIT_COMMITTER_EMAIL git -C "$dir" commit -q -m "Create $name from Churrinche kit $tag"
 done=1
 
 echo "Created $name in $dir (package $package, kit $tag). Local only, no remote."
