@@ -18,7 +18,7 @@ Last reviewed: 2026-11-30.
 ## Juan (accounts and settings)
 
 - [ ] `butler login` once on the Mac (opens the browser), so builds can be uploaded to itch.io.
-- [ ] Play API access for the publishing tool: a Google Cloud project with the Google Play Android
+- [x] Play API access for the publishing tool (done 2026-11-30; checked read-only against Bichoku): a Google Cloud project with the Google Play Android
       Developer API enabled, a service account with a JSON key saved as
       `~/keys/churrinche-play.json` (back it up with the upload key), and that account invited in
       Play Console → Users and permissions with release permission for all apps.
