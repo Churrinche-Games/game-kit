@@ -44,3 +44,7 @@ Last reviewed: 2026-11-30.
 - [ ] Next update when there's something for players: write the release notes in
       `docs/store/release-notes/<version>.<lang>.txt` and release with the publishing tool (the
       `release-game` skill). 0.1.0 is tagged `v0.1.0`; the first real run of the tool.
+  - [ ] After that first run on itch.io: butler creates a new `web` upload beside the one uploaded by
+        hand. In the game's Edit page, tick "This file will be played in the browser" on the new
+        one (with the same embed settings: 540×960, mobile friendly, fullscreen button) and delete
+        the old upload. Later pushes replace the `web` upload in place.
