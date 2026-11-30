@@ -1,6 +1,6 @@
 # Publishing tool: design
 
-Status: draft for Juan's approval (2026-11-30).
+Status: approved by Juan (2026-11-30); built in kit v0.6.0.
 
 ## Intent
 
