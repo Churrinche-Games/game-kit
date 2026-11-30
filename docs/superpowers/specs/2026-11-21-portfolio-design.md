@@ -196,7 +196,7 @@ Not included: `addon-development` (editor plugins; our kit is runtime code), god
 
 - `new-game`: creates `~/src/<game>` with the harness, the kit and the skills.
 - `game-art`: how to draw in the engraving style, with the generator. Written with the first game's art, once the generator exports SVG files by script.
-- `release-game`: the release checklist below, Play and itch.io.
+- `release-game`: releasing an update with the kit's publishing tool (`tools/publish/`; design in `2026-11-30-publish-tool-design.md`).
 
 `THIRD_PARTY.md` in the kit lists each vendored skill with its source, commit and license. Updating a skill is a deliberate kit release.
 
@@ -242,7 +242,7 @@ The order after #2 is not fixed; quick releases can slot in between bigger ones.
 5. Privacy policy (required by Play even with no data collected) on the GitHub Pages site.
 6. Content rating, target audience 13+, Data safety (no data collected).
 7. Closed test with the standing tester group for 14 days; collect feedback.
-8. Production on Play; publish on itch.io; make the repo public if it isn't yet.
+8. Production on Play; publish on itch.io; make the repo public if it isn't yet. Every update after the first Play upload goes out with the kit's publishing tool (`tools/publish/publish.mjs`, the `release-game` skill).
 9. Add the game to the kit's More games list, tag a kit release, sync it into the other games with their next update.
 
 ## Left to the builder

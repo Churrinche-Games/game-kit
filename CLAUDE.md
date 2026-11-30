@@ -23,6 +23,7 @@ This repo is home base: work that spans repos starts here. Open items: [docs/stu
 - Play signing: upload key at `~/keys/churrinche-upload.jks` (alias `churrinche-upload`). Ask Juan for the password with a secret prompt (file delivery), pass it through the environment, and delete the file right after the build.
 - itch.io uploads go through butler (`~/.local/bin/butler`).
 - Juan approves designs but doesn't review implementation plans: write the plan, mention its path, then build.
+- Game updates go out through `tools/publish/publish.mjs` (the `release-game` skill): `--plan` first, Juan's yes, then the run. That yes is his OK to push that game's `main` and tag for that release only.
 
 ## Environment
 
@@ -36,6 +37,7 @@ tools/check.sh    # everything: import, GUT tests, shell tests, lint, format. Mu
 tools/vendor.sh   # re-copy third-party code from the pinned refs in tools/vendor.lock
 tools/new-game.sh <slug> "<Name>"   # create ~/src/<slug> from the newest kit tag (see the new-game skill)
 tools/sync-kit.sh [--force] <tag> ~/src/<game>   # vendor a kit tag into a game (refuses over local edits; does not commit)
+node tools/publish/publish.mjs ~/src/<game> <version> [--track internal] [--plan]   # release a game update (see the release-game skill; Node 26)
 ```
 
 The pieces, if you need one alone (`GODOT` defaults to `/Applications/Godot.app/Contents/MacOS/Godot`):
@@ -66,6 +68,7 @@ tests/                   GUT tests mirroring addons/churrinche_kit; tests/art/ a
 .claude/skills/          vetted third-party skills (vendored) + our own (OWN-SKILLS.txt); _licenses/
 templates/game/          the game template new-game.sh copies ({{NAME}}, {{SLUG}}, {{PACKAGE}}, {{KIT_TAG}}, {{DATE}})
 tools/                   check.sh, vendor.sh + vendor.lock, sync-kit.sh, new-game.sh, art/ (style reference)
+  publish/               the publishing tool (Play API, butler, gh), built-in Node only; tests in tests/publish/
 docs/superpowers/        specs/ and plans/
 THIRD_PARTY.md           every vendored item with source, ref and license
 LICENSE, LICENSE-ART.md  MIT for code; CC BY-NC 4.0 for art and sound; name and logo not licensed
