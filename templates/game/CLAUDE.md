@@ -19,6 +19,7 @@ A small, free, open-source, Argentine-themed game by Churrinche Games, made with
 
 ```sh
 tools/check.sh   # everything: import, GUT tests, shell tests, lint, format. Must pass before work is done.
+tools/export.sh web|aab|aab-release   # builds into build/; releases go through the kit's publish tool (release-game skill)
 ```
 
 GUT exits 0 when a test script fails to parse, so use `tools/check.sh`, not bare GUT, to call something done.
@@ -31,7 +32,7 @@ src/<feature>/         game code and scenes, one folder per feature
 tests/                 GUT tests mirroring src/
 addons/churrinche_kit/ the kit (vendored, see Repo)
 addons/gut/            GUT (vendored with the kit)
-export_presets.cfg     Android and Web; tests, GUT, docs and tools are excluded from exports
+export_presets.cfg     Android (Gradle AAB for Play) and Web; tests, GUT, docs, tools and build are excluded
 docs/superpowers/      specs/ and plans/
 ```
 

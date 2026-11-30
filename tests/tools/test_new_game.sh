@@ -32,6 +32,9 @@ check test_harness_files '[ -f "$g/.claude/settings.json" ] && grep -q ponytail 
 check test_secrets_ignored 'grep -qx "\*.keystore" "$g/.gitignore" && grep -qx "\*.jks" "$g/.gitignore"'
 check test_template_has_game_info 'grep -qxF "name=\"Mi Juego & Cía\"" "$g/game_info.cfg" && grep -qxF "repo_url=\"https://github.com/churrinche-games/mi-juego\"" "$g/game_info.cfg" && grep -qxF "email=\"\"" "$g/game_info.cfg"'
 check test_presets_have_store_features '[ "$(grep -c "^custom_features=\"play\"" "$g/export_presets.cfg")" = 1 ] && [ "$(grep -c "^custom_features=\"itch\"" "$g/export_presets.cfg")" = 1 ] && [ "$(grep -c "^include_filter=\"game_info.cfg\"" "$g/export_presets.cfg")" = 2 ]'
+check test_export_script_for_publishing '[ -x "$g/tools/export.sh" ] && (cd "$g" && bash tools/export.sh 2>&1; true) | grep -qF "usage: tools/export.sh web|aab|aab-release" && grep -qF "build/android/mi-juego.aab" "$g/tools/export.sh"'
+check test_play_preset_is_gradle_aab 'grep -qxF "export_path=\"build/android/mi-juego.aab\"" "$g/export_presets.cfg" && grep -qxF "gradle_build/use_gradle_build=true" "$g/export_presets.cfg" && grep -qxF "gradle_build/export_format=1" "$g/export_presets.cfg" && [ "$(grep -c "^exclude_filter=.*build/\*" "$g/export_presets.cfg")" = 2 ]'
+check test_android_build_template_ignored 'grep -qx "/android/" "$g/.gitignore"'
 check test_project_has_kit_strings_and_back 'grep -qF "res://addons/churrinche_kit/i18n/kit_strings.es.translation" "$g/project.godot" && grep -qxF "config/quit_on_go_back=false" "$g/project.godot"'
 GODOT="${GODOT:-/Applications/Godot.app/Contents/MacOS/Godot}"
 (cd "$g" && "$GODOT" --headless --export-pack Web "$work/web.pck" > "$work/out" 2>&1)

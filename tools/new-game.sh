@@ -51,7 +51,7 @@ find "$dir" -type f -print0 | xargs -0 perl -pi -e '
 mkdir -p "$dir/.superpowers/sdd" "$dir/docs/superpowers/specs" "$dir/docs/superpowers/plans"
 printf '*\n' > "$dir/.superpowers/sdd/.gitignore"
 touch "$dir/docs/superpowers/specs/.gitkeep" "$dir/docs/superpowers/plans/.gitkeep"
-chmod +x "$dir/tools/check.sh"
+chmod +x "$dir/tools/check.sh" "$dir/tools/export.sh"
 
 git -C "$dir" init -q -b main
 KIT_DIR="$kit" bash "$kit/tools/sync-kit.sh" "$tag" "$dir" > /dev/null
