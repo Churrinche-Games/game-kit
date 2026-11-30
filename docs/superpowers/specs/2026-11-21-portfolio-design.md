@@ -220,7 +220,7 @@ Ordered by build sequence. Each game is a genre with our own Argentine theme.
 | # | Game | Mode | Notes |
 |---|---|---|---|
 | 1 | **Bichoku** (sudoku, Argentine animals) | levels by difficulty | Port of the web version to Godot. Proves the whole pipeline: kit, art direction, Play, itch.io. |
-| 2 | 2048-style merge | endless | Small logic; tiles that grow (coins → bills, plain mate → fancy mate…). |
+| 2 | **Moneditas** (2048-style merge, Argentine coins → bills) | endless + album | Repo `~/src/moneditas`. |
 | 3 | Match-3 | levels | Cascades and specials. |
 | 4 | Merge-2 | endless + orders | Biggest of the grid games. |
 | 5 | Alfajor stacker | endless | One-tap; quick filler release. |
@@ -265,6 +265,7 @@ The order after #2 is not fixed; quick releases can slot in between bigger ones.
 - **2026-11-23 Licenses:** MIT for code, CC BY-NC 4.0 for art and sound, name and logo not licensed.
 - **2026-11-24 Art direction:** banknote engraving after the bills' chibi vignettes (see Art direction); no pixel art, no carpincho.
 - **2026-11-24 Colour and size:** one ink per drawing with no tints, each subject its own ink; a simple level of detail for 40 px and below.
+- **2026-11-30 Moneditas exception:** Moneditas (#2, the merge game) shows real Argentine coin and bill values, written small, on deliberately simplified pieces (one motif each, no portraits). Real layouts, portraits, BCRA marks, seals and security features stay forbidden. The rule holds for every other game. See `~/src/moneditas/docs/superpowers/specs/2026-11-30-moneditas-design.md`.
 
 ## Still open
 
