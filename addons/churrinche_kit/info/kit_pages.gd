@@ -1,6 +1,7 @@
 class_name KitPages
 extends RefCounted
-## The shared pages, each filling an open KitSheet: About, third-party licenses, Feedback, Support.
+## The shared pages, each filling an open KitSheet: About, third-party licenses, Feedback, Support,
+## More games.
 
 
 static func about(sheet: KitSheet, info: KitGameInfo, on_licenses: Callable) -> void:
@@ -56,6 +57,18 @@ static func support(sheet: KitSheet, info: KitGameInfo, build_store: StringName)
 		sheet.add_text(_t("KIT_SUPPORT_TEXT") % info.name)
 		for link in links:
 			sheet.add_link(link.name, link.url)
+	sheet.add_button(_t("KIT_CLOSE"))
+
+
+static func has_more_games(current_slug: String, build_store: StringName) -> bool:
+	return not KitGames.listed(current_slug, build_store).is_empty()
+
+
+## The portfolio's other released games, one link each.
+static func more_games(sheet: KitSheet, current_slug: String, build_store: StringName) -> void:
+	sheet.add_title(_t("KIT_MORE_GAMES"))
+	for g in KitGames.listed(current_slug, build_store):
+		sheet.add_link(g.name, g.url)
 	sheet.add_button(_t("KIT_CLOSE"))
 
 

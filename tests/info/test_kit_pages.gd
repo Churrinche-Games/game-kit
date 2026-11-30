@@ -110,3 +110,18 @@ func test_licenses_mention_godot() -> void:
 	var all := " ".join(_texts(sheet))
 	assert_string_contains(all, "Godot Engine")
 	assert_string_contains(all, "FreeType")
+
+
+func test_more_games_sheet_has_a_link_per_game() -> void:
+	var sheet := _sheet()
+	KitPages.more_games(sheet, "moneditas", &"play")
+	var texts := _texts(sheet)
+	assert_has(texts, "More games")
+	assert_has(texts, "Bichoku")
+	_button(sheet, "Bichoku").pressed.emit()
+	assert_eq(_opened, ["https://play.google.com/store/apps/details?id=com.churrinche.bichoku"])
+
+
+func test_has_more_games_only_with_another_released_game() -> void:
+	assert_true(KitPages.has_more_games("moneditas", &"play"))
+	assert_false(KitPages.has_more_games("bichoku", &"play"))

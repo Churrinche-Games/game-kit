@@ -57,9 +57,9 @@ project.godot            the kit is itself a Godot project, so the addon is test
 addons/churrinche_kit/   the runtime addon games vendor
   kit_version.gd         ChurrincheKit.VERSION
   save/                  SaveStore: versioned JSON save, migrations, broken saves moved aside
-  ui/                    KitTheme (Theme from palette slots), KitSheet (modal scrolling panel)
+  ui/                    KitTheme (Theme from palette slots), KitSheet (modal scrolling panel), KitFireworks (win show)
   i18n/                  KitLanguage (device default es/en, saved override), kit_strings.csv (KIT_* keys)
-  info/                  KitGameInfo (res://game_info.cfg, store flag), KitLinks, KitPages (About, licenses, Feedback, Support)
+  info/                  KitGameInfo (res://game_info.cfg, store flag), KitLinks, KitPages (About, licenses, Feedback, Support, More games), KitGames (the portfolio list)
   sound/                 KitSound: effects + looping music, separate switches; synth.mjs for sound build scripts
   mobile/                KitMobile: safe area in canvas units, back button
   art/engraving.mjs      the engraving style as a Node library for games' art build scripts (not a Godot resource)

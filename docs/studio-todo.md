@@ -48,3 +48,11 @@ Last reviewed: 2026-11-30.
         hand. In the game's Edit page, tick "This file will be played in the browser" on the new
         one (with the same embed settings: 540×960, mobile friendly, fullscreen button) and delete
         the old upload. Later pushes replace the `web` upload in place.
+- [ ] With the next kit sync (v0.7.0 or later): replace `src/screen/fireworks.gd` with the kit's
+      `KitFireworks` (pass the bright animal inks), and add a More games entry to Ajustes
+      (`KitPages.more_games`) once Moneditas is released.
+
+## Moneditas
+
+- [ ] Being built (`~/src/moneditas`, design 2026-11-30). When it's released, set `released` to
+      true for it in the kit's `KitGames`, tag the kit and sync it into both games.
