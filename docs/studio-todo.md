@@ -36,8 +36,8 @@ Last reviewed: 2026-11-30.
 ## Kit
 
 - [x] **Publishing tool**: `tools/publish/publish.mjs` and the `release-game` skill (2026-11-30).
-- [ ] Release kit v0.5.5 with the template's new support links, the template's `tools/export.sh` and
-      the `release-game` skill, and sync it into Bichoku.
+- [x] Kit v0.6.0 (the template's support links and `tools/export.sh`, the `release-game` skill),
+      synced into Bichoku (2026-11-30). Push the tag with the other unpushed commits.
 
 ## Bichoku
 
