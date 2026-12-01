@@ -48,9 +48,8 @@ Last reviewed: 2026-11-30.
         hand. In the game's Edit page, tick "This file will be played in the browser" on the new
         one (with the same embed settings: 540×960, mobile friendly, fullscreen button) and delete
         the old upload. Later pushes replace the `web` upload in place.
-- [ ] With the next kit sync (v0.7.0 or later): replace `src/screen/fireworks.gd` with the kit's
-      `KitFireworks` (pass the bright animal inks), and add a More games entry to Ajustes
-      (`KitPages.more_games`) once Moneditas is released.
+- [x] Kit v0.7.1 synced (2026-12-01): the win fireworks are the kit's `KitFireworks`, and Ajustes
+      has More games (lists Moneditas). Players get both with the next update.
 
 ## Moneditas
 
