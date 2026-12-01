@@ -49,7 +49,7 @@ are no.
 |---|---|
 | App or game | Game |
 | Category | The game's genre (Bichoku and Moneditas: Puzzle) |
-| Tags | Up to five that fit: e.g. Puzzle, Casual, Offline, Single player |
+| Tags | Up to five from the Console's list, e.g. Puzzle, Casual. Offline and Single player aren't offered as tags. |
 | Email | `churrinchegames@gmail.com` |
 | Phone | Leave empty |
 | Website | `https://churrinche-games.github.io` |
