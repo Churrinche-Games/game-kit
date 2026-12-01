@@ -27,7 +27,7 @@ Design: `~/src/game-kit/docs/superpowers/specs/2026-11-30-publish-tool-design.md
    source ~/.nvm/nvm.sh && nvm use 26 >/dev/null && \
    GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD="$(cat "$file")" \
      node ~/src/game-kit/tools/publish/publish.mjs ~/src/<game> <version> <<< y; \
-   status=$?; rm -f "$file"; exit $status
+   rc=$?; rm -f "$file"; exit $rc
    ```
    The `y` on stdin is Juan's yes from step 5; the tool prints the same summary again before reading it.
 7. **Report:** the step list it printed, the Play, itch.io and GitHub links, that Play goes live after Google's review, and "Send for review" in the Play Console if the tool says Play didn't send it. If it stopped, say at which step and why; after the fix, run the same command again (back to step 4 if what will happen changed).
