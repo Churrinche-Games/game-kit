@@ -2,6 +2,10 @@
 
 All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
+## 0.7.1 — 2026-12-01
+
+- `KitGames`: Moneditas is released, so Bichoku and Moneditas list each other under More games. `listed()` takes an optional games list, for tests.
+
 ## 0.5.4 — 2026-11-26
 
 - `KitSheet`: switch and button labels wrap onto more lines instead of widening the panel past its width (a long Spanish setting pushed it off the right edge of a phone).

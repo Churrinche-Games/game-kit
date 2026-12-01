@@ -54,5 +54,5 @@ Last reviewed: 2026-11-30.
 
 ## Moneditas
 
-- [ ] Being built (`~/src/moneditas`, design 2026-11-30). When it's released, set `released` to
-      true for it in the kit's `KitGames`, tag the kit and sync it into both games.
+- [x] Released 2026-12-01: Google Play (`com.churrinche.moneditas`) and itch.io (web only);
+      `released` in `KitGames` since kit v0.7.1.

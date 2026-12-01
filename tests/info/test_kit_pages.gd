@@ -122,6 +122,7 @@ func test_more_games_sheet_has_a_link_per_game() -> void:
 	assert_eq(_opened, ["https://play.google.com/store/apps/details?id=com.churrinche.bichoku"])
 
 
-func test_has_more_games_only_with_another_released_game() -> void:
+## Whether a game is listed at all is KitGames' test; here, each released game sees the other.
+func test_has_more_games_with_another_released_game() -> void:
 	assert_true(KitPages.has_more_games("moneditas", &"play"))
-	assert_false(KitPages.has_more_games("bichoku", &"play"))
+	assert_true(KitPages.has_more_games("bichoku", &"play"))

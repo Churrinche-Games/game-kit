@@ -220,7 +220,7 @@ Ordered by build sequence. Each game is a genre with our own Argentine theme.
 | # | Game | Mode | Notes |
 |---|---|---|---|
 | 1 | **Bichoku** (sudoku, Argentine animals) | levels by difficulty | Port of the web version to Godot. Proves the whole pipeline: kit, art direction, Play, itch.io. |
-| 2 | **Moneditas** (2048-style merge, Argentine coins → bills) | endless + album | Repo `~/src/moneditas`. |
+| 2 | **Moneditas** (2048-style merge, Argentine coins → bills) | endless + album | Repo `~/src/moneditas`. Released 2026-12-01 (Play and itch.io). |
 | 3 | Match-3 | levels | Cascades and specials. |
 | 4 | Merge-2 | endless + orders | Biggest of the grid games. |
 | 5 | Alfajor stacker | endless | One-tap; quick filler release. |
