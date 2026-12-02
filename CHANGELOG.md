@@ -2,6 +2,10 @@
 
 All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
+## 0.7.2 — 2026-12-02
+
+- `KitSound.set_music`: a WAV imported without a loop (loop end 0) now loops whole. Before, it looped an empty range and the music was silent (Moneditas 0.1.0 shipped without music this way; Bichoku imports its music with a loop, so it wasn't affected).
+
 ## 0.7.1 — 2026-12-01
 
 - `KitGames`: Moneditas is released, so Bichoku and Moneditas list each other under More games. `listed()` takes an optional games list, for tests.

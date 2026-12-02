@@ -114,3 +114,23 @@ func test_when_all_are_busy_the_one_ending_first_is_reused() -> void:
 	sound.play(&"tap")
 	var players := sound.find_children("*", "AudioStreamPlayer", false, false)
 	assert_eq(players.filter(func(p: AudioStreamPlayer) -> bool: return p.stream == long).size(), 3)
+
+
+## A WAV imported without looping has loop_end 0: looping it as is would loop an empty range,
+## which is silence (Moneditas 0.1.0 shipped with no music this way).
+func test_music_loops_the_whole_stream_when_imported_without_a_loop() -> void:
+	var wav := _wav(2.0)
+	assert_eq(wav.loop_end, 0)
+	_sound().set_music(wav)
+	assert_eq(wav.loop_mode, AudioStreamWAV.LOOP_FORWARD)
+	assert_eq(wav.loop_begin, 0)
+	assert_eq(wav.loop_end, 44100)
+
+
+func test_music_keeps_a_loop_the_import_set() -> void:
+	var wav := _wav(2.0)
+	wav.loop_mode = AudioStreamWAV.LOOP_FORWARD
+	wav.loop_begin = 100
+	wav.loop_end = 30000
+	_sound().set_music(wav)
+	assert_eq([wav.loop_begin, wav.loop_end], [100, 30000])
