@@ -123,4 +123,5 @@ Last reviewed: 2026-11-30.
 
 - [x] Released 2026-12-01: Google Play (`com.churrinche.moneditas`) and itch.io (web only);
       `released` in `KitGames` since kit v0.7.1.
-- [ ] 0.1.1: the music (silent in 0.1.0; kit v0.7.2 is synced, 2026-12-02). Release it.
+- [x] 0.1.1 released 2026-12-02 with the publishing tool: the music (silent in 0.1.0; kit v0.7.2).
+      Play live after Google's review.
