@@ -93,6 +93,11 @@ Last reviewed: 2026-11-30.
     callables on the game's screen, caption texts and positions) and its tests. The skill:
     run it, look at a contact sheet of frames in both languages, go through the table in
     gameplay-clip.md, then upload.
+    - Listening found a real bug: the clip had **no music**, and neither does the released game
+      (Play and itch.io). `KitSound.set_music` looped Moneditas' WAV, imported without a loop,
+      over an empty range (`loop_end` 0): silence. Fixed in kit v0.7.2 and synced. The clip
+      checks should include "music audible" (a spectrogram or `volumedetect` between effects),
+      not only "has an audio stream".
     Still open: Juan to watch both clips with sound and judge them; upload once the channel
     exists; Bichoku's clip.
   - [ ] Juan: a YouTube channel for the studio (the clips' home for Play and Shorts).
@@ -112,3 +117,4 @@ Last reviewed: 2026-11-30.
 
 - [x] Released 2026-12-01: Google Play (`com.churrinche.moneditas`) and itch.io (web only);
       `released` in `KitGames` since kit v0.7.1.
+- [ ] 0.1.1: the music (silent in 0.1.0; kit v0.7.2 is synced, 2026-12-02). Release it.
