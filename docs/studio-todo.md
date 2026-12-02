@@ -43,6 +43,58 @@ Last reviewed: 2026-11-30.
       Maker, ffmpeg to `build/store/clip-<lang>.mp4`). Try it by hand on Moneditas first; once it
       works, add a `gameplay-clip` skill for running it, and record clips for Bichoku and
       Moneditas.
+  - [x] Hand-made test run on Moneditas (2026-12-02): `tools/clip.sh` in the game records
+        `build/store/clip-es-419.mp4` and `clip-en-US.mp4` (1080×1920, 30 fps, H.264 + AAC, 20 s,
+        about 30 s per language). The script is `tools/clip/clip_plan.gd` (tested in
+        `tests/tools/test_clip_plan.gd`), the runner `tools/clip/clip.gd` + `clip.tscn`.
+        **What worked:**
+    - The plan as pure data with GUT tests for the rules: a seed, a start board, swipes at fixed
+      times, captions in both languages; the tests check every swipe merges, the first merge
+      lands before 3 s, the last swipe makes the payoff, 15–30 s, captions short and not
+      overlapping. A throwaway script printing the board after each swipe found a good start
+      board in two tries. A top-row cascade ($10 → $20 → $50 → $100, one swipe each) can't be
+      spoiled by spawns: they can't land in a full row.
+    - Driving the real game screen through what it already has: a save file for the start
+      state, `swipe()`, `album_button()`, closing its `KitSheet`. No game code changed.
+      `KitSound.clock` set to the clip's own time.
+    - Movie Maker (`--write-movie x.avi --fixed-fps 30`) records the game's music and effects
+      in the AVI. The audio is bit-identical between runs.
+    - The scene and its script live in `tools/`, which the presets already exclude (checked:
+      nothing of it in the web `.pck`). No `class_name`, so nothing reaches the class cache.
+    - Captions in a `CanvasLayer` card (dark, paper text, the kit theme's font) in the top
+      margin above the header.
+    - The order: merges from 0.6 s, the $100 win card with fireworks, the card closed after the
+      fireworks, then the album showing the new bill under "Completá el álbum".
+    **What didn't, or needed a workaround:**
+    - Movie Maker **ignores `--resolution`**: it records at the project's viewport size
+      (720×1280). Fix: `clip.sh` writes a temporary `override.cfg` (viewport 1080×1920,
+      `window/stretch/scale=1.5`, so the same 720×1280 layout renders sharper), removes it on
+      exit, and the game's `.gitignore` lists it. The template tool should own this.
+    - The AVI is MJPEG in full-range `yuvj420p`: ffmpeg must convert the range and matrix
+      (`scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709`) and tag
+      BT.709. `editor/movie_writer/mjpeg_quality=1.0` is set in the override; not verified
+      that it applies (the AVI's size barely changed). Recording a PNG sequence plus WAV would
+      avoid the extra lossy step.
+    - Homebrew's ffmpeg (4.4) was broken (missing `libunistring.2.dylib`); `brew upgrade ffmpeg`
+      fixed it (9.1; it also upgraded `scrcpy`). The tool should check `ffmpeg -version` first.
+    - Video is **not bit-identical** between runs: faint differences of a few levels at edges
+      from about 1 s on, invisible to the eye; the cause wasn't found. "Same clip on every run"
+      holds by eye, not by checksum.
+    - Captions collide with game UI that comes and goes: the top caption covered the album's
+      title, so a caption can be `low`. The template should let each caption say where it sits.
+    - The win card opens on the same frame as the $100 merge, so the bill's own merge pop is
+      hidden. Game-specific; a short delay before the win card would show it.
+    - `tools/store.sh` starts with `rm -rf build/store`, which **deletes the clips**: run it
+      before `clip.sh`, or have the template keep `clip-*.mp4`.
+    - It needs a window, which opens on the screen for each language.
+    **For the template and the skill:** generic: `clip.sh` (override, one recording per
+    language, ffmpeg, a check of size, fps, length and audio), the caption overlay and a
+    timeline runner that calls actions at times. Per game: the plan (start state, actions as
+    callables on the game's screen, caption texts and positions) and its tests. The skill:
+    run it, look at a contact sheet of frames in both languages, go through the table in
+    gameplay-clip.md, then upload.
+    Still open: Juan to watch both clips with sound and judge them; upload once the channel
+    exists; Bichoku's clip.
   - [ ] Juan: a YouTube channel for the studio (the clips' home for Play and Shorts).
 
 ## Bichoku
