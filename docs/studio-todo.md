@@ -112,10 +112,11 @@ Last reviewed: 2026-11-30.
         `~/keys/churrinche-youtube-token.json`; the consent screen is "In production", unverified,
         so the token doesn't expire) and `tools/publish/youtube-upload.mjs <game> [--lang]
         [--privacy] [--plan]` (`build/store/clip-<lang>.mp4` with `docs/store/clip.<lang>.txt`).
-        A private test upload of Moneditas' es-419 clip worked.
-  - [ ] Juan: send Google's "YouTube API Services – Audit and Quota Extension" form. Until it
-        passes, every API upload is locked private (Play needs unlisted or public); upload the
-        Play clips by hand meanwhile. A studio privacy page covering the tools helps the audit.
+        Moneditas' clips are up as unlisted (links in its `docs/store/youtube.md`).
+  - [ ] The audit: Google's docs say uploads from unverified API projects are locked private,
+        but unlisted uploads stayed unlisted after processing (2026-12-02). Keep an eye on them;
+        if they ever flip to private, send the "YouTube API Services – Audit and Quota Extension"
+        form (a studio privacy page covering the tools helps).
 
 ## Bichoku
 
