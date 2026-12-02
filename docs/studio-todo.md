@@ -106,7 +106,16 @@ Last reviewed: 2026-11-30.
       not only "has an audio stream".
     Still open: Juan to watch both clips with sound and judge them; upload once the channel
     exists; Bichoku's clip.
-  - [ ] Juan: a YouTube channel for the studio (the clips' home for Play and Shorts).
+  - [x] Juan: a YouTube channel for the studio, Churrinche Games (2026-12-02).
+  - [x] YouTube uploads (2026-12-02): `tools/publish/youtube-auth.mjs` (one sign-in as the brand
+        channel; Desktop OAuth client in `~/keys/churrinche-youtube-client.json`, refresh token in
+        `~/keys/churrinche-youtube-token.json`; the consent screen is "In production", unverified,
+        so the token doesn't expire) and `tools/publish/youtube-upload.mjs <game> [--lang]
+        [--privacy] [--plan]` (`build/store/clip-<lang>.mp4` with `docs/store/clip.<lang>.txt`).
+        A private test upload of Moneditas' es-419 clip worked.
+  - [ ] Juan: send Google's "YouTube API Services – Audit and Quota Extension" form. Until it
+        passes, every API upload is locked private (Play needs unlisted or public); upload the
+        Play clips by hand meanwhile. A studio privacy page covering the tools helps the audit.
 
 ## Bichoku
 
