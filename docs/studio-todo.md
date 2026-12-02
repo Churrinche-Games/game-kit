@@ -86,7 +86,13 @@ Last reviewed: 2026-11-30.
       hidden. Game-specific; a short delay before the win card would show it.
     - `tools/store.sh` starts with `rm -rf build/store`, which **deletes the clips**: run it
       before `clip.sh`, or have the template keep `clip-*.mp4`.
-    - It needs a window, which opens on the screen for each language.
+    - It needs a window, which opens on the screen for each language. **macOS stops drawing a
+      covered window**: once focus went back to another app, `DisplayServer.window_can_draw()`
+      turned false and Movie Maker repeated the last image while the sound went on, so the
+      pieces looked frozen. Fix: `--always-on-top`, and the runner quits with an error the
+      moment `window_can_draw()` is false. The template needs both; the skill should say not
+      to switch Spaces or full-screen another app during a recording. A check worth adding:
+      count changed frames (`ffmpeg -f framemd5`); a frozen clip has very few.
     **For the template and the skill:** generic: `clip.sh` (override, one recording per
     language, ffmpeg, a check of size, fps, length and audio), the caption overlay and a
     timeline runner that calls actions at times. Per game: the plan (start state, actions as
