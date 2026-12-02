@@ -38,6 +38,12 @@ Last reviewed: 2026-11-30.
 - [x] **Publishing tool**: `tools/publish/publish.mjs` and the `release-game` skill (2026-11-30).
 - [x] Kit v0.6.0 (the template's support links and `tools/export.sh`, the `release-game` skill),
       synced into Bichoku (2026-11-30). Push the tag with the other unpushed commits.
+- [ ] **Gameplay clip recorder** (idea, 2026-12-02): a template tool that records each game's
+      clip by the rules in [gameplay-clip.md](gameplay-clip.md) (a seeded demo scene, Godot's Movie
+      Maker, ffmpeg to `build/store/clip-<lang>.mp4`). Try it by hand on Moneditas first; once it
+      works, add a `gameplay-clip` skill for running it, and record clips for Bichoku and
+      Moneditas.
+  - [ ] Juan: a YouTube channel for the studio (the clips' home for Play and Shorts).
 
 ## Bichoku
 

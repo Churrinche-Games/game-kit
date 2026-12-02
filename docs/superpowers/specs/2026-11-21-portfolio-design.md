@@ -235,10 +235,10 @@ The order after #2 is not fixed; quick releases can slot in between bigger ones.
 
 ## Release process (per game)
 
-1. Game design doc in `docs/superpowers/specs/`.
+1. Game design doc in `docs/superpowers/specs/`, starting with its core moment (the `new-game` skill says how).
 2. Build with TDD; tests, lint and the build check pass.
 3. Signed AAB (Play App Signing) and web/APK builds for itch.io.
-4. Store listings in es-419 and en-US: name, descriptions, icon, screenshots, feature graphic, all made in code like the game.
+4. Store listings in es-419 and en-US: name, descriptions, icon, screenshots, feature graphic, and a gameplay clip ([docs/gameplay-clip.md](../../gameplay-clip.md)), all made in code like the game.
 5. Privacy policy (required by Play even with no data collected) on the GitHub Pages site.
 6. Content rating, target audience 13+, Data safety (no data collected).
 7. Closed test with the standing tester group for 14 days; collect feedback.

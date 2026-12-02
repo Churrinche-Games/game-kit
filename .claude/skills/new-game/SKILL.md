@@ -20,6 +20,7 @@ Every Churrinche game repo is created by `~/src/game-kit/tools/new-game.sh`. It 
 6. **Stay local.** No remote, no push, no GitHub repo until Juan says so.
 7. **Tell Juan:** the folder, the kit tag, that it is local only, and the Android package, saying it becomes permanent with the first Google Play upload (so this is the moment to change it).
 8. **Next: the game's design,** with superpowers:brainstorming. Save it at exactly the path the new CLAUDE.md links (`docs/superpowers/specs/<creation date>-<slug>-design.md`), even if it is written on a later day. No game code before the design.
+   - **Start the design with the core moment:** a `## Core moment` section right after Intent, which says in one sentence what the player does again and again that is fun on its own, and how it pays off. Test it: would a 15-second clip of it, muted, with no explanation, make someone want to play? If not, rework the moment before the rules around it. Everything else in the design serves this moment. It is also what the game's clip shows (`~/src/game-kit/docs/gameplay-clip.md`).
 
 ## Quick reference
 

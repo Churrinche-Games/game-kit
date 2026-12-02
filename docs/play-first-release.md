@@ -72,7 +72,7 @@ Fill the default language (es-419), then **Manage translations › Add your own 
 | 7-inch tablet | `1080x1920-*` again | same |
 | 10-inch tablet | `1536x2048-*` | same |
 | Desktop (Chromebook), 16:9, each side ≥ 1080 px | `1920x1080-*` | same |
-| Video | Leave empty | |
+| Video | The game's es-419 clip on YouTube, if it has one ([gameplay-clip.md](gameplay-clip.md)); else empty | The en-US clip |
 
 Add screenshots in the order the game names them (Moneditas: board, new piece, album, win). Tick
 that the store assets were **made with AI**.
