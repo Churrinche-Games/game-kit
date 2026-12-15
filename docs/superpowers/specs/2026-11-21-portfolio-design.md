@@ -93,7 +93,7 @@ Subjects:
 - **The young of a native animal**, sitting or standing, in **three-quarter view** (turned on the diagonal, never straight front or side).
 - Head about as big as the body; one continuous silhouette, not glued shapes.
 - **Native flowers** (mburucuyá and others) as companions and decoration.
-- Not used: the carpincho (several attempts never looked right) and the ceibo.
+- Not used: the ceibo. The carpincho was out too (early attempts never looked right) until Comealfajores' young carpincho, approved 2026-12-15: use that drawing (`~/src/comealfajores/tools/art/animals.mjs`).
 
 Drawing:
 
