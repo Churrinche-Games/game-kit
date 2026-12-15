@@ -53,7 +53,7 @@ Design: `~/src/game-kit/docs/superpowers/specs/2026-11-30-publish-tool-design.md
 ## Not this skill
 
 - A game's **first** Play upload: the app is created and its first bundle uploaded by hand in the Play Console (see the game's `docs/release-checklist.md`). The tool handles every update after that.
-- Store listings, screenshots and graphics (`tools/store.sh` makes the assets; the Console takes them).
+- Store listings, screenshots and graphics: `node ~/src/game-kit/tools/publish/listing.mjs ~/src/<game> --plan`, show Juan, wait for his yes, then the run (see the kit's `docs/play-first-release.md`).
 - The itch.io APK: Android players go to Google Play.
 
 ## Common mistakes

@@ -19,7 +19,7 @@ The publishing tool is **one command that takes a game from "ready" to "released
 
 ## Non-goals
 
-- Store listings, screenshots, graphics, content rating, Data safety: still done in the Console (rare, and `tools/store.sh` already makes the assets).
+- Content rating, Data safety and the other forms: still done in the Console. (Store listings were here too until 2026-12-15; now `tools/publish/listing.mjs`.)
 - A game's **first** Play upload: Play requires the app to be created and the first bundle uploaded by hand in the Console. The tool handles every update after that.
 - The itch.io APK (Android players on itch.io go to Google Play; decided in Bichoku's checklist).
 - Staged rollouts, promoting a build between tracks, Play's managed publishing.

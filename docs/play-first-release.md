@@ -57,7 +57,14 @@ are no.
 
 ### Store listing
 
-Fill the default language (es-419), then **Manage translations › Add your own translations**
+Claude can fill all of this in, in every language, once the app exists in the Console (before its
+first release too): `node tools/publish/listing.mjs ~/src/<game> --plan`, Juan's yes, then the run.
+It reads `docs/store/listing.<lang>.md`, the links in `docs/store/youtube.md` and the images in
+`build/store/`, and sends only what differs. Adding a language is adding its `listing.<lang>.md`;
+without images of its own it shows the default language's. Left for the Console: the desktop
+screenshots and the "made with AI" tick. Save and close the listing page in the Console before a run.
+
+By hand: fill the default language (es-419), then **Manage translations › Add your own translations**
 (en-US) and fill that one too. Texts from `docs/store/listing.<lang>.md`; images from
 `build/store/` (`tools/store.sh`).
 
@@ -68,7 +75,7 @@ Fill the default language (es-419), then **Manage translations › Add your own 
 | Full description (4000 max) | Full description | Full description |
 | App icon, 512×512 | `icon-512.png` (one for both) | same |
 | Feature graphic, 1024×500 | `feature-es-419.png` | `feature-en-US.png` |
-| Phone screenshots | `screenshots/es-419/es-419-1080x1920-*` and `es-419-1080x2160-*` | `screenshots/en-US/…` |
+| Phone screenshots | `screenshots/es-419/es-419-1080x1920-*` | `screenshots/en-US/…` |
 | 7-inch tablet | `es-419-1080x1920-*` again | same |
 | 10-inch tablet | `es-419-1536x2048-*` | same |
 | Desktop (Chromebook), 16:9, each side ≥ 1080 px | `es-419-1920x1080-*` | same |

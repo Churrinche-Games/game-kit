@@ -7,6 +7,9 @@ const SCOPE = "https://www.googleapis.com/auth/androidpublisher";
 const API = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications";
 const UPLOAD_API = "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications";
 
+// The listing images the API takes and our games have.
+export const IMAGE_TYPES = ["icon", "featureGraphic", "phoneScreenshots", "sevenInchScreenshots", "tenInchScreenshots"];
+
 const b64 = (obj) => Buffer.from(JSON.stringify(obj)).toString("base64url");
 
 export function signJwt(key, nowSeconds) {
@@ -53,6 +56,18 @@ export function playClient({ keyFile, fetch = globalThis.fetch, now = () => Date
     return fn(`${API}/${pkg}/edits/${edit.id}`, `${UPLOAD_API}/${pkg}/edits/${edit.id}`);
   }
 
+  // Makes the edit live. Some apps' changes have to be sent for review by hand in the Console.
+  async function commit(edit) {
+    try {
+      await call("POST", `${edit}:commit`);
+      return { notSentForReview: false };
+    } catch (err) {
+      if (!/changesNotSentForReview/.test(err.message)) throw err;
+      await call("POST", `${edit}:commit?changesNotSentForReview=true`);
+      return { notSentForReview: true };
+    }
+  }
+
   return {
     // The highest version code Play has (any track) and the codes each track's releases hold.
     async status(pkg) {
@@ -81,13 +96,49 @@ export function playClient({ keyFile, fetch = globalThis.fetch, now = () => Date
         const releaseNotes = Object.entries(notes).map(([language, text]) => ({ language, text }));
         if (releaseNotes.length) release.releaseNotes = releaseNotes;
         await call("PUT", `${edit}/tracks/${track}`, { json: { track, releases: [release] } });
+        return commit(edit);
+      });
+    },
+
+    // The store listing Play has: {defaultLanguage, listings: {lang: {text, images: {type: [sha256]}}}}.
+    async listings(pkg) {
+      return withEdit(pkg, async (edit) => {
+        const { defaultLanguage } = await call("GET", `${edit}/details`);
+        const { listings = [] } = await call("GET", `${edit}/listings`);
+        const out = {};
+        for (const { language, ...text } of listings) {
+          const images = {};
+          for (const type of IMAGE_TYPES) {
+            const got = await call("GET", `${edit}/listings/${language}/${type}`);
+            images[type] = (got.images ?? []).map((i) => i.sha256);
+          }
+          out[language] = { text, images };
+        }
+        await call("DELETE", edit);
+        return { defaultLanguage, listings: out };
+      });
+    },
+
+    // Sends listingChanges' result in one edit: all of it goes live, or none of it.
+    async updateListings(pkg, changes) {
+      return withEdit(pkg, async (edit, upload) => {
         try {
-          await call("POST", `${edit}:commit`);
-          return { notSentForReview: false };
+          for (const { lang, text, images } of changes) {
+            await call("PUT", `${edit}/listings/${lang}`, { json: { language: lang, ...text } });
+            for (const [type, files] of Object.entries(images)) {
+              await call("DELETE", `${edit}/listings/${lang}/${type}`);
+              for (const { file } of files) {
+                await call("POST", `${upload}/listings/${lang}/${type}?uploadType=media`, {
+                  body: readFileSync(file),
+                  contentType: "image/png",
+                });
+              }
+            }
+          }
+          return await commit(edit);
         } catch (err) {
-          if (!/changesNotSentForReview/.test(err.message)) throw err;
-          await call("POST", `${edit}:commit?changesNotSentForReview=true`);
-          return { notSentForReview: true };
+          await call("DELETE", edit).catch(() => {});
+          throw err;
         }
       });
     },

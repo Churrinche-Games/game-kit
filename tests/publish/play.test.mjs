@@ -4,7 +4,7 @@ import { generateKeyPairSync, createVerify } from "node:crypto";
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { signJwt, playClient } from "../../tools/publish/play.mjs";
+import { signJwt, playClient, IMAGE_TYPES } from "../../tools/publish/play.mjs";
 
 const { privateKey, publicKey } = generateKeyPairSync("rsa", { modulusLength: 2048 });
 const KEY = {
@@ -156,4 +156,58 @@ test("an API error names the call, the status and Play's message", async () => {
   await assert.rejects(playClient({ keyFile: keyFile(), fetch }).status("com.churrinche.demo"), {
     message: `Play POST ${BASE}/edits: 403 The caller does not have permission`,
   });
+});
+
+test("listings reads the default language, each language's texts and image hashes, then discards the edit", async () => {
+  const routes = {
+    [`POST ${BASE}/edits`]: { id: "e1" },
+    [`GET ${BASE}/edits/e1/details`]: { defaultLanguage: "es-419" },
+    [`GET ${BASE}/edits/e1/listings`]: { listings: [{ language: "es-419", title: "Hola" }] },
+    [`DELETE ${BASE}/edits/e1`]: {},
+  };
+  for (const t of IMAGE_TYPES) routes[`GET ${BASE}/edits/e1/listings/es-419/${t}`] = t === "icon" ? { images: [{ sha256: "aa" }] } : {};
+  const { fetch, calls } = fakeFetch(routes);
+  const got = await playClient({ keyFile: keyFile(), fetch }).listings("com.churrinche.demo");
+  assert.equal(got.defaultLanguage, "es-419");
+  assert.deepEqual(got.listings["es-419"].text, { title: "Hola" });
+  assert.deepEqual(got.listings["es-419"].images.icon, ["aa"]);
+  assert.deepEqual(got.listings["es-419"].images.phoneScreenshots, []);
+  assert.equal(calls().at(-1).method, "DELETE");
+});
+
+function listingRoutes(extra = {}) {
+  return {
+    [`POST ${BASE}/edits`]: { id: "e1" },
+    [`PUT ${BASE}/edits/e1/listings/en-US`]: {},
+    [`DELETE ${BASE}/edits/e1/listings/en-US/icon`]: {},
+    [`POST ${UPLOAD}/edits/e1/listings/en-US/icon?uploadType=media`]: {},
+    [`POST ${BASE}/edits/e1:commit`]: {},
+    [`DELETE ${BASE}/edits/e1`]: {},
+    ...extra,
+  };
+}
+function iconChange() {
+  const file = join(mkdtempSync(join(tmpdir(), "img-")), "i.png");
+  writeFileSync(file, "png");
+  return [{ lang: "en-US", text: { title: "Hello" }, images: { icon: [{ file }] } }];
+}
+
+test("updateListings writes the texts, replaces the images in order and commits once", async () => {
+  const { fetch, calls } = fakeFetch(listingRoutes());
+  const r = await playClient({ keyFile: keyFile(), fetch }).updateListings("com.churrinche.demo", iconChange());
+  assert.deepEqual(r, { notSentForReview: false });
+  assert.deepEqual(calls().map((c) => `${c.method} ${c.url.split("/edits")[1]}`), [
+    "POST ", "PUT /e1/listings/en-US", "DELETE /e1/listings/en-US/icon",
+    "POST /e1/listings/en-US/icon?uploadType=media", "POST /e1:commit",
+  ]);
+  assert.deepEqual(JSON.parse(calls()[1].body), { language: "en-US", title: "Hello" });
+  assert.equal(calls()[3].headers["Content-Type"], "image/png");
+});
+
+test("updateListings discards the edit when an image is refused, so Play keeps what it had", async () => {
+  const { fetch, calls } = fakeFetch(
+    listingRoutes({ [`POST ${UPLOAD}/edits/e1/listings/en-US/icon?uploadType=media`]: { status: 400, body: { error: { message: "bad image" } } } }),
+  );
+  await assert.rejects(playClient({ keyFile: keyFile(), fetch }).updateListings("com.churrinche.demo", iconChange()), /bad image/);
+  assert.equal(`${calls().at(-1).method} ${calls().at(-1).url}`, `DELETE ${BASE}/edits/e1`);
 });
