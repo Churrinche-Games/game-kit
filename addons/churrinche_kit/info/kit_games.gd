@@ -18,6 +18,13 @@ const ALL: Array[Dictionary] = [
 		"itch_url": "https://churrinche-games.itch.io/moneditas",
 		"released": true,
 	},
+	{
+		"slug": "comealfajores",
+		"name": "Comealfajores",
+		"play_url": "https://play.google.com/store/apps/details?id=com.churrinche.comealfajores",
+		"itch_url": "https://churrinche-games.itch.io/comealfajores",
+		"released": true,
+	},
 ]
 
 

@@ -2,6 +2,11 @@
 
 All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
+## 0.8.1 — 2026-12-15
+
+- `KitGames` lists Comealfajores, so the other games show it under More games.
+- `tools/publish/listing.mjs` fills in a game's Google Play listing in every language.
+
 ## 0.8.0 — 2026-12-15
 
 - `KitSound.music_speed`: plays the music faster or slower (pitch follows), without restarting it.
