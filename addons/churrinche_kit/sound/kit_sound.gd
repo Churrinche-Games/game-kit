@@ -15,6 +15,11 @@ var music_on := false:
 	set(value):
 		music_on = value
 		_update_music()
+## How fast the music plays, 1 as recorded. Like a tape, faster is also higher; it never restarts.
+var music_speed := 1.0:
+	set(value):
+		music_speed = maxf(0.1, value)
+		_music.pitch_scale = music_speed
 
 var _effects := {}
 var _players: Array[AudioStreamPlayer] = []

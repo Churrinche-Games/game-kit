@@ -134,3 +134,25 @@ func test_music_keeps_a_loop_the_import_set() -> void:
 	wav.loop_end = 30000
 	_sound().set_music(wav)
 	assert_eq([wav.loop_begin, wav.loop_end], [100, 30000])
+
+
+func test_music_speed_changes_the_music_only() -> void:
+	var sound := _sound()
+	sound.set_music(_wav())
+	sound.music_on = true
+	var players := sound.find_children("*", "AudioStreamPlayer", false, false)
+	var before := players.map(func(p: AudioStreamPlayer) -> float: return p.pitch_scale)
+	assert_eq(before, [1.0, 1.0, 1.0, 1.0, 1.0])
+	sound.music_speed = 1.2
+	var faster := 0
+	for p: AudioStreamPlayer in players:
+		if is_equal_approx(p.pitch_scale, 1.2):
+			faster += 1
+	assert_eq(faster, 1)
+	assert_true(sound.is_music_playing(), "no restart")
+
+
+func test_music_speed_stays_above_zero() -> void:
+	var sound := _sound()
+	sound.music_speed = 0.0
+	assert_gt(sound.music_speed, 0.0)
