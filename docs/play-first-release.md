@@ -68,14 +68,19 @@ Fill the default language (es-419), then **Manage translations › Add your own 
 | Full description (4000 max) | Full description | Full description |
 | App icon, 512×512 | `icon-512.png` (one for both) | same |
 | Feature graphic, 1024×500 | `feature-es-419.png` | `feature-en-US.png` |
-| Phone screenshots | `screenshots/es-419/1080x1920-*` and `1080x2160-*` | `screenshots/en-US/…` |
-| 7-inch tablet | `1080x1920-*` again | same |
-| 10-inch tablet | `1536x2048-*` | same |
-| Desktop (Chromebook), 16:9, each side ≥ 1080 px | `1920x1080-*` | same |
+| Phone screenshots | `screenshots/es-419/es-419-1080x1920-*` and `es-419-1080x2160-*` | `screenshots/en-US/…` |
+| 7-inch tablet | `es-419-1080x1920-*` again | same |
+| 10-inch tablet | `es-419-1536x2048-*` | same |
+| Desktop (Chromebook), 16:9, each side ≥ 1080 px | `es-419-1920x1080-*` | same |
 | Video | The game's es-419 clip on YouTube, if it has one ([gameplay-clip.md](gameplay-clip.md)); else empty | The en-US clip |
 
-Add screenshots in the order the game names them (Moneditas: board, new piece, album, win). Tick
-that the store assets were **made with AI**.
+Screenshots are named `<lang>-<W>x<H>-<n>-<scene>.png` (`es-419-1080x1920-1-stack.png`), inside
+`screenshots/<lang>/`: `n` is the order they go in the store, from 1, so sorting by name sorts them.
+Every new game's `tools/shots/screenshots.gd` names them this way, and its
+`tests/release/test_store_assets.sh` checks it (copy both from Comealfajores). Bichoku and Moneditas
+still have the older `<W>x<H>-<scene>.png`; change them when their screenshots are next rendered.
+
+Tick that the store assets were **made with AI**.
 
 Play builds never mention donations; the listing tests in each game check this.
 
