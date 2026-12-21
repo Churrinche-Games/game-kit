@@ -9,7 +9,7 @@ Last reviewed: 2026-11-30.
 
 - [x] **GitHub Sponsors approval** (applied 2026-11-27, approved 2026-12-21): the page is live at
       github.com/sponsors/Churrinche-Games. The site and the games' itch.io builds link to it.
-  - [ ] Push `.github` (two commits: Sponsors and Ko-fi in `FUNDING.yml`).
+  - [x] `.github` pushed (Sponsors and Ko-fi in `FUNDING.yml`).
 
 ## Juan (accounts and settings)
 
@@ -22,10 +22,9 @@ Last reviewed: 2026-11-30.
       money reaches you; check the itch.io revenue share (default 10%, can be lowered).
 - [ ] Ko-fi: check how to withdraw from PayPal to an Argentine account; open
       ko-fi.com/churrinchegames in a private window to see the page as visitors do.
-- [ ] GitHub org description (still empty), e.g. "Small, free, open-source games with Argentine
-      animals."
-- [ ] Tick **Sponsorships** under Settings → General → Features in every public repo (off in
-      all six on 2026-12-21), so the Sponsor button shows. After the `.github` push.
+- [x] GitHub org description: "Small, free, open-source games with Argentine animals."
+- [x] **Sponsorships** turned on in all six public repos (2026-12-21), so the Sponsor button
+      shows. A new repo starts with it off: Settings → General → Features.
 - [ ] Optional: itch.io profile (Edit theme): a short bio with links to the site and GitHub, the
       site's colours, and `docs/brand/banner-1500x500.png` as the header.
 
