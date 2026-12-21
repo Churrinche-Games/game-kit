@@ -130,3 +130,9 @@ Last reviewed: 2026-11-30.
       `released` in `KitGames` since kit v0.7.1.
 - [x] 0.1.1 released 2026-12-02 with the publishing tool: the music (silent in 0.1.0; kit v0.7.2).
       Play live after Google's review.
+
+## Teros
+
+- [ ] Release candidate built (2026-12-21), local only: Juan plays it, then the steps in its
+      `docs/release-checklist.md`.
+- [ ] Check the 10×10 boards (nest 106 on) on a real phone; if taps miss, those 15 become 9×9.
