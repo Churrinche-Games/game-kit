@@ -7,13 +7,9 @@ Last reviewed: 2026-11-30.
 
 ## Waiting on someone else
 
-- [ ] **GitHub Sponsors approval** (applied 2026-11-27; github.com/sponsors/Churrinche-Games still
-      redirects to the org page). When it's approved:
-  - [ ] Push the unpushed commits in the site, Bichoku, the kit and `.github` (the Sponsors and
-        Ko-fi links, the itch.io link on the site, the itch cover renderer).
-  - [ ] Rebuild Bichoku's web build (`tools/export.sh web`) and upload it to itch.io with butler
-        (`butler push build/web churrinche-games/bichoku:web`), so the game's Support links include
-        Sponsors and Ko-fi.
+- [x] **GitHub Sponsors approval** (applied 2026-11-27, approved 2026-12-21): the page is live at
+      github.com/sponsors/Churrinche-Games. The site and the games' itch.io builds link to it.
+  - [ ] Push `.github` (two commits: Sponsors and Ko-fi in `FUNDING.yml`).
 
 ## Juan (accounts and settings)
 
@@ -28,8 +24,8 @@ Last reviewed: 2026-11-30.
       ko-fi.com/churrinchegames in a private window to see the page as visitors do.
 - [ ] GitHub org description (still empty), e.g. "Small, free, open-source games with Argentine
       animals."
-- [ ] Tick **Sponsorships** under Settings → General → Features in `bichoku` and `game-kit`, so
-      the Sponsor button shows.
+- [ ] Tick **Sponsorships** under Settings → General → Features in every public repo (off in
+      all six on 2026-12-21), so the Sponsor button shows. After the `.github` push.
 - [ ] Optional: itch.io profile (Edit theme): a short bio with links to the site and GitHub, the
       site's colours, and `docs/brand/banner-1500x500.png` as the header.
 
