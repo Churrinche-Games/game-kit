@@ -222,11 +222,12 @@ Ordered by build sequence. Each game is a genre with our own Argentine theme.
 | 1 | **Bichoku** (sudoku, Argentine animals) | levels by difficulty | Port of the web version to Godot. Proves the whole pipeline: kit, art direction, Play, itch.io. |
 | 2 | **Moneditas** (2048-style merge, Argentine coins → bills) | endless + album | Repo `~/src/moneditas`. Released 2026-12-01 (Play and itch.io). |
 | 3 | **Comealfajores** (swipe alfajores from a stack to hungry animals, match three) | endless | Repo `~/src/comealfajores`. Released 2026-12-15 (Play and itch.io). Quick release; replaces the alfajor stacker. |
-| 4 | Match-3 | levels | Cascades and specials. |
-| 5 | Merge-2 | endless + orders | Biggest of the grid games. |
-| 6 | Bondi traffic (sliding-block puzzle) | levels | Levels generated and checked by code. |
-| 7 | Peg shooter | levels | Godot physics. |
-| 8 | Pinball | endless | Godot physics. |
+| 4 | **Teros** (territory logic puzzle: one nest per row, column and territory) | trail + daily | Repo `~/src/teros`. In development since 2026-12-21. |
+| 5 | Match-3 | levels | Cascades and specials. |
+| 6 | Merge-2 | endless + orders | Biggest of the grid games. |
+| 7 | Bondi traffic (sliding-block puzzle) | levels | Levels generated and checked by code. |
+| 8 | Peg shooter | levels | Godot physics. |
+| 9 | Pinball | endless | Godot physics. |
 | later | Fileteado blocks (block placement) | endless | Candidate. |
 | later | Escoba solitaire | levels/endless | Card foundation for truco. |
 | later | Truco | vs computer | Needs a bluffing AI; its own project. |
