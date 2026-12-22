@@ -137,14 +137,14 @@ Last reviewed: 2026-11-30.
 - [x] The double bass is in tune (Payada 0.3.0), approved by Juan (2026-12-22). App builds and store clips made
       before that have the old bass: rebuild them. Acequias' sound has the same correction.
 - [x] Juan heard it in the game on his phone, in the web build (2026-12-22): fine.
-- [ ] After that: rebuild the release candidate and record its store clip again; both have the old sound.
+- [x] Test AAB, web build and both store clips remade with the final sound (2026-12-22).
 - [x] New birds (2026-12-22): traced adults, the earlier tero in brown as the chick; icon, store
       graphics and clip rebuilt. App builds (test AAB, web) rebuilt with them, the new sound and the
       tutorial.
 - [x] Tutorial (2026-12-22): a guided first board on first launch and from How to play, free
       Next step on boards 1–8, automatic light footprints. Store screenshots and clips redone.
 - [x] Juan tried the tutorial, sound and music on the web build (2026-12-22): approved.
-- [ ] Release candidate built (2026-12-21), local only: Juan plays it, then the steps in its
+- [ ] Release candidate approved by Juan (2026-12-22), local only. Next: the steps in its
       `docs/release-checklist.md`.
 - [x] The 10×10 boards (nest 106 on) work on Juan's phone (2026-12-22): they stay.
 
