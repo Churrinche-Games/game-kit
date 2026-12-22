@@ -162,9 +162,13 @@ File layout inside the engine, script format, the room's sound, how many takes p
 page's exact look, and Teros' other effects (within "real recordings, layered, quieter than the
 music").
 
+## Decided by Juan
+
+- **2026-12-22 Priority:** this engine and the art engine come first; the games wait. So Teros isn't
+  released until it has its new sound (and its store clip is recorded again).
+
 ## Open for Juan
 
-- **Teros' release:** its release candidate has the old sound. Wait for the new sound, or release
-  now and update later? Its store clip has the old sound too and would be recorded again.
+- **The name:** something from Argentine music plus "sound engine", so it's clear which tool it is.
 - **Public or private:** it starts as a local repo. Publishing it (MIT) would let others rebuild
   Churrinche's open-source sounds. It can be decided later.
