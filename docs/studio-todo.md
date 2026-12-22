@@ -146,6 +146,10 @@ Last reviewed: 2026-11-30.
       `docs/release-checklist.md`.
 - [ ] Check the 10×10 boards (nest 106 on) on a real phone; if taps miss, those 15 become 9×9.
 
+- [ ] With its next kit sync (v0.10.0 or later): delete its `tools/art/trace.mjs` and import `tracer`,
+      `frame` and `spot` from the kit's `art/trace.mjs`. `tests/tools/test_art.sh` must still pass (its
+      eye, `part` and `light` may differ slightly from the kit's).
+
 ## The December 2026 batch
 
 Designs approved and reviewed 2026-12-22; how they're built: the batch section of the
