@@ -4,6 +4,12 @@ All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
 ## Unreleased
 
+- `game-art` skill: how to make a game's drawings with the art engine. `new-game` and the game template point to it.
+- `art/trace.mjs`: `tracer` (traced parts, solid shapes, strokes and the eye, in photo units) and `spot`, so games don't copy them.
+- `tools/art/trace-grid.mjs`: the grid's numbers are drawn as lines, since `render_svg.gd` draws no text.
+
+## 0.9.0 — 2026-12-22
+
 - New art direction for new games: subjects traced from photos with true proportions, then engraved (portfolio design, Art direction). Released games keep their art. The game template points to it.
 - `art/trace.mjs`: `smoothPath` (points to path data the engraving library reads) and `frame` (photo to drawing coordinates, with mirroring).
 - `tools/art/trace-grid.mjs` (measuring grid and outline check over a photo) and `tools/art/traced-study.mjs` (the style reference: penguin and hornero).

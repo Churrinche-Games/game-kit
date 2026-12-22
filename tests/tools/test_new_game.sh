@@ -29,6 +29,7 @@ check test_kit_synced_from_latest_tag '[ "$(sed -n 1p "$g/addons/churrinche_kit/
 check test_default_package '[ "$(grep -c "package/unique_name=\"com.churrinche.mijuego\"" "$g/export_presets.cfg")" = 1 ]'
 check test_exports_exclude_tests_and_gut '[ "$(grep -c "^exclude_filter=.*addons/gut/\*" "$g/export_presets.cfg")" = 2 ] && [ "$(grep -c "^exclude_filter=.*tests/\*" "$g/export_presets.cfg")" = 2 ]'
 check test_claude_md_links_spec 'grep -qE "docs/superpowers/specs/[0-9]{4}-[0-9]{2}-[0-9]{2}-mi-juego-design\.md" "$g/CLAUDE.md"'
+check test_points_to_the_art_engine 'grep -qF "game-art" "$g/CLAUDE.md" && [ -f "$g/.claude/skills/game-art/SKILL.md" ] && [ -f "$g/addons/churrinche_kit/art/trace.mjs" ]'
 check test_harness_files '[ -f "$g/.claude/settings.json" ] && grep -q ponytail "$g/.claude/settings.json" && grep -qx ".superpowers/" "$g/.gitignore" && grep -qx "CLAUDE.local.md" "$g/.gitignore" && [ -f "$g/.superpowers/sdd/.gitignore" ] && [ -f "$g/LICENSE" ] && [ -f "$g/LICENSE-ART.md" ]'
 check test_secrets_ignored 'grep -qx "\*.keystore" "$g/.gitignore" && grep -qx "\*.jks" "$g/.gitignore"'
 check test_template_has_game_info 'grep -qxF "name=\"Mi Juego & Cía\"" "$g/game_info.cfg" && grep -qxF "repo_url=\"https://github.com/churrinche-games/mi-juego\"" "$g/game_info.cfg" && grep -qxF "email=\"\"" "$g/game_info.cfg"'

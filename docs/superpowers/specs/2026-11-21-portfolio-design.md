@@ -205,7 +205,7 @@ Not included: `addon-development` (editor plugins; our kit is runtime code), god
 **Our own** (written with the writing-skills process):
 
 - `new-game`: creates `~/src/<game>` with the harness, the kit and the skills.
-- `game-art`: how to draw in the engraving style, with the generator. Written with the first game's art, once the generator exports SVG files by script.
+- `game-art`: how to make a game's drawings with the art engine: finding a photo, tracing, checking, engraving.
 - `release-game`: releasing an update with the kit's publishing tool (`tools/publish/`; design in `2026-11-30-publish-tool-design.md`).
 
 `THIRD_PARTY.md` in the kit lists each vendored skill with its source, commit and license. Updating a skill is a deliberate kit release.
@@ -250,7 +250,7 @@ The order after #2 is not fixed; quick releases can slot in between bigger ones.
 How Acequias, Chin, Telar and Sapo are built. Juan chose release candidates over designs only or prototypes (2026-12-21).
 
 - Juan approves the four designs together. Each game is then built in that order to a **release candidate**: the game complete, `tools/check.sh` passing, AAB and web builds, store graphics, listings in es-419 and en-US, the gameplay clip, the privacy policy text and `docs/release-checklist.md`.
-- **Final art and sound come from the studio's two new tools** (Juan, 2026-12-22), and neither is finished yet: Payada for sound (`~/src/payada-sound-engine`), and an art tool, whose look is now settled (traced engraving, see Art direction; the kit has the first tracing helpers). So each game is built in two stages:
+- **Final art and sound come from the studio's two new tools** (Juan, 2026-12-22), both ready: Payada for sound (`~/src/payada-sound-engine`), and the kit's art engine (`art/trace.mjs` and `art/engraving.mjs`, the `game-art` skill). So each game is built in two stages:
   1. **Playable:** rules, boards, screens, texts, saves and tests, with plain shapes and no sound. No throwaway art or synth sounds. This doesn't wait for the tools.
   2. **Release candidate:** final art and sound, then the store material, which shows them.
 - The four games follow the traced engraving rules in the Art direction section.

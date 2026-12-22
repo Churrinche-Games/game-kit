@@ -10,39 +10,9 @@ import { writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Drawing, FULL, SIMPLE, PAPER, clamp } from "../../addons/churrinche_kit/art/engraving.mjs";
-import { smoothPath, frame } from "../../addons/churrinche_kit/art/trace.mjs";
+import { frame, spot, tracer } from "../../addons/churrinche_kit/art/trace.mjs";
 
 const PI = Math.PI;
-/** A soft spot of light or dark: 1 at its centre, fading out over (rx, ry). */
-const spot = (x, y, cx, cy, rx, ry) => Math.exp(-(((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2));
-
-/** Drawing helpers in photo units: every point, centre and radius goes through the frame. */
-function tracer(dr, ink, f) {
-  const path = (points, closed = true) => smoothPath(f.points(points), closed);
-  return {
-    path,
-    lines: (cx, cy, r0, r1, a0, a1, sp) => ({ circles: f.at(cx, cy), r0: r0 * f.scale, r1: r1 * f.scale, a0, a1, sp }),
-    stroke: (points, w) => dr.line(path(points, false), ink, w),
-    light: (points, w) => dr.path(path(points, false), { fill: "none", stroke: PAPER, "stroke-width": w, "stroke-linecap": "round" }),
-    /** One traced part: paper, engraving, outline. halo is a rim of paper that lifts it off a dark part. */
-    part(points, tone, family, { outline = 2, halo = 0 } = {}) {
-      const d = path(points);
-      if (halo) dr.path(d, { fill: PAPER, stroke: PAPER, "stroke-width": halo * dr.L.ln, "stroke-linejoin": "round" });
-      dr.path(d, { fill: PAPER });
-      dr.engrave(d, ink, (X, Y) => clamp(tone(...f.inverse(X, Y), X, Y)), family);
-      if (outline) dr.outline(d, ink, outline);
-      return d;
-    },
-    /** The dot eye at true size, a little bigger in the simple level so it still reads. */
-    eye(x, y, full, simple) {
-      const [ex, ey] = f.at(x, y), r = dr.L.simple ? simple : full;
-      dr.circle(ex, ey, r * 1.45, { fill: PAPER });
-      dr.circle(ex, ey, r, { fill: ink });
-      dr.circle(ex + r * 0.34, ey - r * 0.36, r * 0.32, { fill: PAPER });
-    },
-  };
-}
-
 export const PENGUIN_SHAPES = {
   body: [
     [82, 53], [90, 47], [104, 46], [126, 52], [152, 61], [165, 54], [182, 52], [206, 58],

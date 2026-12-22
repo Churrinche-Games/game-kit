@@ -112,7 +112,7 @@ Portrait 720×1280.
 
 ## Art
 
-Final art is made with the studio's new art tool, once Juan has settled its look (portfolio design, batch section). Until then the game uses plain shapes, behind one script that says which drawing goes where.
+Final art is made with the kit's art engine (the `game-art` skill): subjects traced from CC0 or public domain photos, then engraved. Until then the game uses plain shapes, behind one script that says which drawing goes where.
 
 - Our own 48-card deck, with the four traditional suits drawn from scratch. The number is very large in two corners and reads at a glance. 10, 11 and 12 are animals. No existing deck is copied.
 - Four native animals with three faces each: calm, playing, dismayed.

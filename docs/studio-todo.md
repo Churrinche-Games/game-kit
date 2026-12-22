@@ -154,7 +154,8 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
 - [ ] **The sound engine (Payada) and the art engine come first** (Juan, 2026-12-22); the other games
       wait for them, and so do Acequias' final art and sound.
   - [x] The art look is settled (2026-12-22): traced engraving, in the portfolio design's Art direction.
-        The kit has the tracing helpers and the reference; they reach games with the next kit tag.
+        The kit has the tracing helpers and the reference; the `game-art` skill says how to use them.
+        **The art engine is done**; what each game draws is that game's work.
 - [x] Acequias: playable version, plain shapes and no sound (2026-12-22, `~/src/acequias`, local only).
   - [x] Juan played it (2026-12-22): works as a first pass. Next: final art and sound, once the engines are ready.
   - [x] Art approved and in the game (2026-12-22). Left for the release candidate: sound (Payada), the small vines on a real phone, icon and store material.

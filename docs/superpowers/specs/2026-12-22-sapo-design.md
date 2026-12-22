@@ -96,7 +96,7 @@ Portrait 720×1280.
 
 ## Art
 
-Final art is made with the studio's new art tool, once Juan has settled its look (portfolio design, batch section). Until then the game uses plain shapes, behind one script that says which drawing goes where.
+Final art is made with the kit's art engine (the `game-art` skill): subjects traced from CC0 or public domain photos, then engraved. Until then the game uses plain shapes, behind one script that says which drawing goes where.
 
 - The toad is a **native toad** *(my call)*, alive rather than bronze: it follows the disc with its eyes, flinches when hit and gulps when fed. The traditional toad is a bronze figure; a living one gives the core moment its joke. The disc never seems to hurt it.
 - *La vieja* is drawn as an old wooden figure, kindly, not a caricature.

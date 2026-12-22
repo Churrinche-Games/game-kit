@@ -1,3 +1,4 @@
 # Our own skills (not vendored). One directory name per line.
+game-art
 new-game
 release-game
