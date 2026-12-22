@@ -135,7 +135,7 @@ Last reviewed: 2026-11-30.
 
 - [x] Its new sound, made with Payada, is approved on the listening page (2026-12-22), local only.
 - [ ] Juan compares it with Payada 0.3.0, which puts the bass in tune (`docs/handoff.md` in Payada); Acequias is rebuilt with it too.
-- [ ] Juan hears it in the game on a phone.
+- [x] Juan heard it in the game on his phone, in the web build (2026-12-22): fine.
 - [ ] After that: rebuild the release candidate and record its store clip again; both have the old sound.
 - [x] New birds (2026-12-22): traced adults, the earlier tero in brown as the chick; icon, store
       graphics and clip rebuilt. App builds (test AAB, web) rebuilt with them, the new sound and the
