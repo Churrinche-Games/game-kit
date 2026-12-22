@@ -17,7 +17,7 @@ This repo is home base: work that spans repos starts here. Open items: [docs/stu
 - Sibling repos, all public in the `Churrinche-Games` org:
   - `~/src/bichoku`: Bichoku (on Google Play as `com.churrinche.bichoku`, and on itch.io at churrinche-games.itch.io/bichoku, web build only). Its release steps: `docs/release-checklist.md`.
   - `~/src/churrinche-games.github.io`: the studio site (GitHub Pages; a push deploys it) and each game's privacy policy at `/<game>/privacy/`.
-  - `~/src/payada-sound-engine` (not in the org, local only): the sound engine for all of Juan's projects. New game sound is made with it, from real recordings; `synth.mjs` stays only until every game has moved.
+  - `~/src/payada-sound-engine` (not in the org; private at `github.com/juansturla/payada-sound-engine`): the sound engine for all of Juan's projects. New game sound is made with it, from real recordings; `synth.mjs` stays only until every game has moved.
   - `~/src/churrinche-github-profile`: the org's `.github` repo (`FUNDING.yml`, read org-wide).
 - Every Churrinche repo commits as `10248860+juansturla@users.noreply.github.com`; set it in a new repo before the first commit. No personal email in commits or anywhere public.
 - Studio contact: `churrinchegames@gmail.com`. Donations (itch.io builds and the site only, never Play): Cafecito, GitHub Sponsors, Ko-fi, itch.io pay-what-you-want; the links live in each game's `game_info.cfg` `[support]`, the kit template, the site and `FUNDING.yml`.
