@@ -1,7 +1,7 @@
 // The Churrinche engraving style as a small SVG library (Node 18+, no packages). Games draw their
 // subjects with it in a build script and commit the SVGs; Godot imports those (this file is not a
-// Godot resource and is never exported). Reference: tools/art/engraving-study.html in the kit, and
-// the portfolio design's Art direction section.
+// Godot resource and is never exported). Reference: tools/art/traced-study.html in the kit, and
+// the portfolio design's Art direction section. Silhouettes come from photos: see trace.mjs.
 //
 // The style: one ink per drawing on paper, no tints. Tone is made by a family of parallel lines that
 // follow the form; each line swells where the tone is dark (engrave). Pale markings are smooth

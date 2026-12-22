@@ -2,6 +2,12 @@
 
 All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
+## Unreleased
+
+- New art direction for new games: subjects traced from photos with true proportions, then engraved (portfolio design, Art direction). Released games keep their art. The game template points to it.
+- `art/trace.mjs`: `smoothPath` (points to path data the engraving library reads) and `frame` (photo to drawing coordinates, with mirroring).
+- `tools/art/trace-grid.mjs` (measuring grid and outline check over a photo) and `tools/art/traced-study.mjs` (the style reference: penguin and hornero).
+
 ## 0.8.1 — 2026-12-15
 
 - `KitGames` lists Comealfajores, so the other games show it under More games.

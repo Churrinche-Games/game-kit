@@ -145,6 +145,8 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
 
 - [ ] **The sound engine (Payada) and the art engine come first** (Juan, 2026-12-22); the other games
       wait for them, and so do Acequias' final art and sound.
+  - [x] The art look is settled (2026-12-22): traced engraving, in the portfolio design's Art direction.
+        The kit has the tracing helpers and the reference; they reach games with the next kit tag.
 - [x] Acequias: playable version, plain shapes and no sound (2026-12-22, `~/src/acequias`, local only).
   - [ ] Juan plays it: is the difficulty right, and is holding a piece to pin it easy to find?
 - [ ] Chin: playable version.

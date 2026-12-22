@@ -42,7 +42,7 @@ docs/superpowers/      specs/ and plans/
 - **TDD is the rule:** write a failing test first, watch it fail, then write the minimal code to pass.
 - Feature folders in `src/`; tests in `tests/` mirroring them. Pure logic in plain `RefCounted` scripts, out of nodes and scenes.
 - Static typing in GDScript everywhere.
-- Art follows the kit's engraving style (design doc, Art direction; reference `~/src/game-kit/tools/art/engraving-study.html`).
+- Art follows the kit's traced engraving style: real subjects traced from CC0 or public domain photos, then engraved (portfolio design, Art direction; reference `~/src/game-kit/tools/art/traced-study.html`).
 - Pin new dependencies to existing major versions; don't add a dependency when a few lines will do.
 - Keystores and passwords never enter the repo.
 - Never add co-author or AI attribution to commits or PRs.

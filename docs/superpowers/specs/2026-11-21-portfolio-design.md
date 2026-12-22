@@ -86,23 +86,33 @@ A build flag (`store = play | itch`) decides what the Support screen shows.
 
 All art is made by Claude in code; no AI image generators and no external asset files beyond CC0 fallbacks.
 
-**Locked (2026-11-24): banknote engraving, after the small chibi vignettes on the back of the Argentine peso bills** (the young animals in the bottom-left corner: the yaguareté cub on $500, the cóndor chick on $50, the taruca fawn on $100). The reference study is `tools/art/engraving-study.html` (pingüino, hornero chick, mburucuyá, at both levels of detail).
+**Locked (2026-12-22): traced engraving.** Real animals and plants, traced from photos with their true proportions, then engraved like the drawings on old banknotes. The reference is `tools/art/traced-study.html` (penguin and hornero; its script is the worked example).
+
+It replaces the look of 2026-11-24 (round young animals after the peso bills' chibi vignettes; `tools/art/engraving-study.html`). **Released games keep that look** and aren't redrawn; Teros keeps its art too. New games, from Acequias on, use this one, and one game never mixes the two.
 
 Subjects:
 
-- **The young of a native animal**, sitting or standing, in **three-quarter view** (turned on the diagonal, never straight front or side).
-- Head about as big as the body; one continuous silhouette, not glued shapes.
-- **Native flowers** (mburucuyá and others) as companions and decoration.
-- Not used: the ceibo. The carpincho was out too (early attempts never looked right) until Comealfajores' young carpincho, approved 2026-12-15: use that drawing (`~/src/comealfajores/tools/art/animals.mjs`).
+- **Native animals as they are**, usually adults, in the pose and view where the species is easiest to recognize. Side view is fine; young ones are fine when the game is about them.
+- **True proportions.** What makes the species (the guanaco's long neck, small dark face and long legs) is never shortened to make it cute: the first guanacos drawn that way looked like dogs. The head may grow up to 25% if the face gets lost, nothing else.
+- **Native plants and flowers** the same way, the ceibo included. A cluster or group for large sizes, one flower for small ones.
+- If one ink can't tell a species apart (the hornero is close to any small brown bird), add what does: its mud nest, for example.
+
+How to make one:
+
+1. **Find a photo** that is sharp and shows the whole subject. For anything released it must be **CC0 or public domain** (Wikimedia Commons, searching with `haslicense:unrestricted`), so our own license stays clear. Write its title and license in the drawing's script; don't commit the photo.
+2. **Trace it:** `tools/art/trace-grid.mjs` puts a measuring grid on the photo; the points go through `smoothPath` and `frame` in the kit's `art/trace.mjs`.
+3. **Check the outline over the photo** (`--shapes`) before any engraving, bodies included, not only heads. Say which parts the photo hides and were drawn by eye.
+4. **Juan sees the shapes first** when a subject is new or hard, then the engraving.
+5. **Engrave** with `art/engraving.mjs`, at both levels.
 
 Drawing:
 
 - **One ink per drawing** on cream paper `#f1e6d6`, no washes or tints (tested on 2026-11-24: on the cream paper they add little and lose the look). A game avoids looking monochrome by giving each subject its own ink (blue penguin, terracotta hornero, violet mburucuyá), picked from a shared portfolio set inspired by the bill colours.
 - A solid outline of about 2 units (on a ~200-unit drawing) around the silhouette.
 - **Tone is engraving, not stipple:** families of parallel lines that follow the form (curved cross-section lines), each line **swelling where the tone is dark and thinning or stopping where it is light**. Random ticks and dots look noisy when enlarged and are not used.
-- Most of the body stays bare paper; tone comes from the species' markings (the penguin's black head and chest band, the hornero's darker wing) and a little shading at the rim.
+- Tone comes from the species' own markings first (the penguin's black back, the hornero's darker wing), then from soft light and shade that give the body volume. White parts stay bare paper. Neighbouring parts (body, neck, wing) can have their own line direction; where two meet, the lines should join without a seam.
 - Pale markings (stripes, eyebrows) are **real shapes with a smooth thin outline** that the lines stop at, never just gaps in the lines.
-- A tiny face: a **plain dot eye with one highlight**, sitting in a small clean ring of paper. No ringed or anime eyes.
+- A **plain dot eye with one highlight** at its real size, in a thin ring of paper (a wide ring looks startled). About 40% bigger in the simple level. No anime eyes, and no dog noses or muzzles on other animals.
 - **Two levels of detail**, drawn from the same subject definition:
   - **full** for 56 px and up;
   - **simple** for 40 px and below: about twice the outline width, shading lines spaced about twice as far apart (dark areas read as solid shapes), a larger eye, wider pale markings, and fine details replaced by a few bold strokes (the mburucuyá corona becomes thick spokes).
@@ -240,10 +250,10 @@ The order after #2 is not fixed; quick releases can slot in between bigger ones.
 How Acequias, Chin, Telar and Sapo are built. Juan chose release candidates over designs only or prototypes (2026-12-21).
 
 - Juan approves the four designs together. Each game is then built in that order to a **release candidate**: the game complete, `tools/check.sh` passing, AAB and web builds, store graphics, listings in es-419 and en-US, the gameplay clip, the privacy policy text and `docs/release-checklist.md`.
-- **Final art and sound come from the studio's two new tools** (Juan, 2026-12-22), and neither is built yet: Payada for sound (`~/src/payada-sound-engine`), and an art tool whose look is still being tested (animals traced from photos, more realistic than today's). So each game is built in two stages:
+- **Final art and sound come from the studio's two new tools** (Juan, 2026-12-22), and neither is finished yet: Payada for sound (`~/src/payada-sound-engine`), and an art tool, whose look is now settled (traced engraving, see Art direction; the kit has the first tracing helpers). So each game is built in two stages:
   1. **Playable:** rules, boards, screens, texts, saves and tests, with plain shapes and no sound. No throwaway art or synth sounds. This doesn't wait for the tools.
   2. **Release candidate:** final art and sound, then the store material, which shows them.
-- If the art tool changes the look (adult animals instead of young ones, for example), its rules replace the Art direction section here, and the four games follow them.
+- The four games follow the traced engraving rules in the Art direction section.
 - **One art sheet per game** goes to Juan before the game's final art is built on it. While it waits, work goes on with the next game.
 - Each game: Godot 4.7, a repo made by `new-game.sh` from the newest kit tag, package `com.churrinche.<game>`, offline, no data collected, audience 13+, Spanish and English. Its design moves from this folder to its own repo.
 - Names: web searches on 2026-12-22 found no app called Acequias or Telar; Sapo wasn't settled, and an old iPhone app was called Chin. Search Google Play for each before its first upload.
@@ -282,6 +292,7 @@ How Acequias, Chin, Telar and Sapo are built. Juan chose release candidates over
 - **2026-11-23 Licenses:** MIT for code, CC BY-NC 4.0 for art and sound, name and logo not licensed.
 - **2026-11-24 Art direction:** banknote engraving after the bills' chibi vignettes (see Art direction); no pixel art, no carpincho.
 - **2026-11-24 Colour and size:** one ink per drawing with no tints, each subject its own ink; a simple level of detail for 40 px and below.
+- **2026-12-22 Traced engraving:** realistic subjects traced from photos replace the chibi look for new games; released games aren't redrawn (see Art direction). The ceibo is allowed again.
 - **2026-12-22 Next games:** Acequias, Chin, Telar and Sapo, to release candidates (see the batch section).
 - **2026-11-30 Moneditas exception:** Moneditas (#2, the merge game) shows real Argentine coin and bill values, written small, on deliberately simplified pieces (one motif each, no portraits). Real layouts, portraits, BCRA marks, seals and security features stay forbidden. The rule holds for every other game. See `~/src/moneditas/docs/superpowers/specs/2026-11-30-moneditas-design.md`.
 
