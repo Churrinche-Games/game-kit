@@ -137,7 +137,8 @@ Last reviewed: 2026-11-30.
 - [ ] Juan hears it in the game on a phone.
 - [ ] After that: rebuild the release candidate and record its store clip again; both have the old sound.
 - [x] New birds (2026-12-22): traced adults, the earlier tero in brown as the chick; icon, store
-      graphics and clip rebuilt. The app builds (AAB, web) still have the old birds.
+      graphics and clip rebuilt. App builds (test AAB, web) rebuilt with them, the new sound and the
+      tutorial.
 - [x] Tutorial (2026-12-22): a guided first board on first launch and from How to play, free
       Next step on boards 1–8, automatic light footprints. Store screenshots and clips redone.
 - [ ] Juan tries the tutorial.
