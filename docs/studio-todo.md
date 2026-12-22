@@ -133,8 +133,8 @@ Last reviewed: 2026-11-30.
 
 ## Teros
 
-- [ ] **Its new sound is in** (2026-12-22, made with Payada), local only: Juan listens and approves it
-      (`~/src/payada-sound-engine/bin/payada.mjs listen` in `~/src/teros`), then hears it on his phone.
+- [x] Its new sound, made with Payada, is approved on the listening page (2026-12-22), local only.
+- [ ] Juan hears it in the game on a phone.
 - [ ] After that: rebuild the release candidate and record its store clip again; both have the old sound.
 - [ ] Decide whether it moves to the traced art before release (Juan, 2026-12-22: it might).
 - [ ] Release candidate built (2026-12-21), local only: Juan plays it, then the steps in its
