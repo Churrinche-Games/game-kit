@@ -134,6 +134,7 @@ Last reviewed: 2026-11-30.
 ## Teros
 
 - [ ] **Waits for its new sound** (Juan, 2026-12-22): the sound and art engines come before the games.
+- [ ] Decide whether it moves to the traced art before release (Juan, 2026-12-22: it might).
 - [ ] Release candidate built (2026-12-21), local only: Juan plays it, then the steps in its
       `docs/release-checklist.md`.
 - [ ] Check the 10×10 boards (nest 106 on) on a real phone; if taps miss, those 15 become 9×9.
