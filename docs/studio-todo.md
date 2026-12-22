@@ -166,6 +166,7 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
   - [x] Juan played it (2026-12-22): works as a first pass. Next: final art and sound, once the engines are ready.
   - [x] Art approved and in the game (2026-12-22). Left for the release candidate: the small vines on a real phone, icon and store material.
   - [ ] Sound made with Payada and in the game (2026-12-22): a tonada, and effects of wood, water and leaves. Waiting for Juan's ears.
+  - [x] Sound, made with Payada: "fine for now" (Juan, 2026-12-22).
 - [ ] Chin: playable version.
 - [ ] Telar: playable version.
 - [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
