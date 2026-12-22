@@ -138,6 +138,9 @@ Last reviewed: 2026-11-30.
 - [ ] After that: rebuild the release candidate and record its store clip again; both have the old sound.
 - [x] New birds (2026-12-22): traced adults, the earlier tero in brown as the chick; icon, store
       graphics and clip rebuilt. The app builds (AAB, web) still have the old birds.
+- [x] Tutorial (2026-12-22): a guided first board on first launch and from How to play, free
+      Next step on boards 1–8, automatic light footprints. Store screenshots and clips redone.
+- [ ] Juan tries the tutorial.
 - [ ] Release candidate built (2026-12-21), local only: Juan plays it, then the steps in its
       `docs/release-checklist.md`.
 - [ ] Check the 10×10 boards (nest 106 on) on a real phone; if taps miss, those 15 become 9×9.
