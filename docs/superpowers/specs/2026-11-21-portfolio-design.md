@@ -223,7 +223,7 @@ Ordered by build sequence. Each game is a genre with our own Argentine theme.
 | 2 | **Moneditas** (2048-style merge, Argentine coins → bills) | endless + album | Repo `~/src/moneditas`. Released 2026-12-01 (Play and itch.io). |
 | 3 | **Comealfajores** (swipe alfajores from a stack to hungry animals, match three) | endless | Repo `~/src/comealfajores`. Released 2026-12-15 (Play and itch.io). Quick release; replaces the alfajor stacker. |
 | 4 | **Teros** (territory logic puzzle: one nest per row, column and territory) | trail + daily | Repo `~/src/teros`. In development since 2026-12-21. |
-| 5 | **Acequias** (turn channel pieces to water a Mendoza vineyard) | trail + daily | [Design](2026-12-22-acequias-design.md). |
+| 5 | **Acequias** (turn channel pieces to water a Mendoza vineyard) | trail + daily | Repo `~/src/acequias` (design there). In development since 2026-12-22. |
 | 6 | **Chin** (the speed card game, against animals) | four rivals | [Design](2026-12-22-chin-design.md). First card game. |
 | 7 | **Telar** (nonograms that join into large weavings) | weavings | [Design](2026-12-22-telar-design.md). |
 | 8 | **Sapo** (flick discs into the toad's mouth) | rounds + challenges | [Design](2026-12-22-sapo-design.md). First game with flight and bounces. |
