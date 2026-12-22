@@ -88,7 +88,7 @@ All art is made by Claude in code; no AI image generators and no external asset 
 
 **Locked (2026-12-22): traced engraving.** Real animals and plants, traced from photos with their true proportions, then engraved like the drawings on old banknotes. The reference is `tools/art/traced-study.html` (penguin and hornero; its script is the worked example).
 
-It replaces the look of 2026-11-24 (round young animals after the peso bills' chibi vignettes; `tools/art/engraving-study.html`). **Released games keep that look** and aren't redrawn. New games, from Acequias on, use this one; Teros, not released yet, might move to it too (Juan, 2026-12-22; not decided). One game never mixes the two.
+It replaces the look of 2026-11-24 (round young animals after the peso bills' chibi vignettes; `tools/art/engraving-study.html`). **Released games keep that look** and aren't redrawn. New games, from Acequias on, use this one; one game doesn't mix the two unless Juan chooses it. Teros does: traced adults, and the earlier round tero in brown as the chick (Juan, 2026-12-22), which reads as the baby.
 
 Subjects:
 

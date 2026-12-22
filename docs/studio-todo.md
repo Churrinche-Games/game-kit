@@ -136,7 +136,8 @@ Last reviewed: 2026-11-30.
 - [x] Its new sound, made with Payada, is approved on the listening page (2026-12-22), local only.
 - [ ] Juan hears it in the game on a phone.
 - [ ] After that: rebuild the release candidate and record its store clip again; both have the old sound.
-- [ ] Decide whether it moves to the traced art before release (Juan, 2026-12-22: it might).
+- [x] New birds (2026-12-22): traced adults, the earlier tero in brown as the chick; icon, store
+      graphics and clip rebuilt. The app builds (AAB, web) still have the old birds.
 - [ ] Release candidate built (2026-12-21), local only: Juan plays it, then the steps in its
       `docs/release-checklist.md`.
 - [ ] Check the 10×10 boards (nest 106 on) on a real phone; if taps miss, those 15 become 9×9.
