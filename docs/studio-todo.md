@@ -143,8 +143,8 @@ Last reviewed: 2026-11-30.
 Designs approved and reviewed 2026-12-22; how they're built: the batch section of the
 [portfolio design](superpowers/specs/2026-11-21-portfolio-design.md).
 
-- [ ] Juan: approve or change Fogón, the sound engine (its design is waiting), and settle the art
-      tool's look. Final art and sound of all four games wait for them.
+- [ ] **The sound engine (Payada) and the art engine come first** (Juan, 2026-12-22); the other games
+      wait for them, and so do Acequias' final art and sound.
 - [x] Acequias: playable version, plain shapes and no sound (2026-12-22, `~/src/acequias`, local only).
   - [ ] Juan plays it: is the difficulty right, and is holding a piece to pin it easy to find?
 - [ ] Chin: playable version.

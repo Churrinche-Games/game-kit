@@ -112,7 +112,7 @@ Final art is made with the studio's new art tool, once Juan has settled its look
 
 ## Sound
 
-Real recordings, through Fogón, the studio's sound engine ([design](2026-12-22-sound-engine-design.md)). Until it exists the game is silent, but every sound already has its name and its moment in the code.
+Real recordings, through Payada, the studio's sound engine ([design](2026-12-22-sound-engine-design.md)). Until it exists the game is silent, but every sound already has its name and its moment in the code.
 
 - **Effects:** the loom's comb per cell, softer when dragging; a firmer beat per finished line; a shuttle sweep on the win.
 - **Music:** a slow baguala or huayno feel *(my call)*, original.

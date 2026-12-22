@@ -105,7 +105,7 @@ Final art is made with the studio's new art tool, once Juan has settled its look
 
 ## Sound
 
-Real recordings, through Fogón, the studio's sound engine ([design](2026-12-22-sound-engine-design.md)). Until it exists the game is silent, but every sound already has its name and its moment in the code.
+Real recordings, through Payada, the studio's sound engine ([design](2026-12-22-sound-engine-design.md)). Until it exists the game is silent, but every sound already has its name and its moment in the code.
 
 - **Effects** carry the feel here: bronze on wood, bronze on bronze, the rattle down into the drawer, a deep gulp, the mill's tick. They come before the final tuning.
 - **Music:** a relaxed tango or milonga *(my call)*, quiet by default.

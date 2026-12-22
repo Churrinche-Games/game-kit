@@ -120,7 +120,7 @@ Final art is made with the studio's new art tool, once Juan has settled its look
 
 ## Sound
 
-Real recordings, through Fogón, the studio's sound engine ([design](2026-12-22-sound-engine-design.md)). Until it exists the game is silent, but every sound already has its name and its moment in the code.
+Real recordings, through Payada, the studio's sound engine ([design](2026-12-22-sound-engine-design.md)). Until it exists the game is silent, but every sound already has its name and its moment in the code.
 
 - **Effects:** cards snapping down, a hand slapping a table for Chin, cards swept up, a small sound for each rival. The word "¡CHIN!" is drawn, not spoken.
 - **Music:** a quick chacarera or malambo *(my call)*, with a tighter version for when someone has few cards left.

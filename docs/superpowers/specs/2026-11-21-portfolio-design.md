@@ -240,7 +240,7 @@ The order after #2 is not fixed; quick releases can slot in between bigger ones.
 How Acequias, Chin, Telar and Sapo are built. Juan chose release candidates over designs only or prototypes (2026-12-21).
 
 - Juan approves the four designs together. Each game is then built in that order to a **release candidate**: the game complete, `tools/check.sh` passing, AAB and web builds, store graphics, listings in es-419 and en-US, the gameplay clip, the privacy policy text and `docs/release-checklist.md`.
-- **Final art and sound come from the studio's two new tools** (Juan, 2026-12-22), and neither is built yet: Fogón for sound ([design](2026-12-22-sound-engine-design.md), waiting for approval), and an art tool whose look is still being tested (animals traced from photos, more realistic than today's). So each game is built in two stages:
+- **Final art and sound come from the studio's two new tools** (Juan, 2026-12-22), and neither is built yet: Payada for sound (`~/src/payada-sound-engine`), and an art tool whose look is still being tested (animals traced from photos, more realistic than today's). So each game is built in two stages:
   1. **Playable:** rules, boards, screens, texts, saves and tests, with plain shapes and no sound. No throwaway art or synth sounds. This doesn't wait for the tools.
   2. **Release candidate:** final art and sound, then the store material, which shows them.
 - If the art tool changes the look (adult animals instead of young ones, for example), its rules replace the Art direction section here, and the four games follow them.
