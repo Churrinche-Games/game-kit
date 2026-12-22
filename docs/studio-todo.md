@@ -162,7 +162,8 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
         **The art engine is done**; what each game draws is that game's work.
 - [x] Acequias: playable version, plain shapes and no sound (2026-12-22, `~/src/acequias`, local only).
   - [x] Juan played it (2026-12-22): works as a first pass. Next: final art and sound, once the engines are ready.
-  - [x] Art approved and in the game (2026-12-22). Left for the release candidate: sound (Payada), the small vines on a real phone, icon and store material.
+  - [x] Art approved and in the game (2026-12-22). Left for the release candidate: the small vines on a real phone, icon and store material.
+  - [ ] Sound made with Payada and in the game (2026-12-22): a tonada, and effects of wood, water and leaves. Waiting for Juan's ears.
 - [ ] Chin: playable version.
 - [ ] Telar: playable version.
 - [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
