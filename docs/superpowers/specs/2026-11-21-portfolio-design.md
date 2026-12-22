@@ -223,16 +223,28 @@ Ordered by build sequence. Each game is a genre with our own Argentine theme.
 | 2 | **Moneditas** (2048-style merge, Argentine coins → bills) | endless + album | Repo `~/src/moneditas`. Released 2026-12-01 (Play and itch.io). |
 | 3 | **Comealfajores** (swipe alfajores from a stack to hungry animals, match three) | endless | Repo `~/src/comealfajores`. Released 2026-12-15 (Play and itch.io). Quick release; replaces the alfajor stacker. |
 | 4 | **Teros** (territory logic puzzle: one nest per row, column and territory) | trail + daily | Repo `~/src/teros`. In development since 2026-12-21. |
-| 5 | Match-3 | levels | Cascades and specials. |
-| 6 | Merge-2 | endless + orders | Biggest of the grid games. |
-| 7 | Bondi traffic (sliding-block puzzle) | levels | Levels generated and checked by code. |
-| 8 | Peg shooter | levels | Godot physics. |
-| 9 | Pinball | endless | Godot physics. |
-| later | Fileteado blocks (block placement) | endless | Candidate. |
-| later | Escoba solitaire | levels/endless | Card foundation for truco. |
+| 5 | **Acequias** (turn channel pieces to water a Mendoza vineyard) | trail + daily | [Design](2026-12-22-acequias-design.md). |
+| 6 | **Chin** (the speed card game, against animals) | ladder of rivals | [Design](2026-12-22-chin-design.md). First card game. |
+| 7 | **Telar** (nonograms that join into large weavings) | weavings | [Design](2026-12-22-telar-design.md). |
+| 8 | **Sapo** (flick discs into the toad's mouth) | rounds + challenges | [Design](2026-12-22-sapo-design.md). First game with flight and bounces. |
+| later | Generala (dice), Bondi traffic (sliding blocks), Fileteado blocks | | Small candidates. |
+| later | Subte, Rayuela, Peludo, Bochas, Barrilete, Asado | | Ideas from 2026-12-21. |
+| later | Match-3, Merge-2, Peg shooter, Pinball | | Bigger; match-3 is close to Comealfajores. |
+| later | Escoba, Chinchón | vs computer | Can reuse Chin's deck. |
 | later | Truco | vs computer | Needs a bluffing AI; its own project. |
 
 The order after #2 is not fixed; quick releases can slot in between bigger ones.
+
+## The batch of December 2026 (games 5 to 8)
+
+How Acequias, Chin, Telar and Sapo are built. Juan chose release candidates over designs only or prototypes (2026-12-21).
+
+- Juan approves the four designs together. Each game is then built in that order to a **release candidate**: the game complete, `tools/check.sh` passing, AAB and web builds, store graphics, listings in es-419 and en-US, the gameplay clip, the privacy policy text and `docs/release-checklist.md`.
+- **One art sheet per game** goes to Juan before the game's final art is built on it. While it waits, work goes on with the rules, the data and the next game.
+- Each game: Godot 4.7, a repo made by `new-game.sh` from the newest kit tag, package `com.churrinche.<game>`, offline, no data collected, audience 13+, Spanish and English. Its design moves from this folder to its own repo.
+- Names: web searches on 2026-12-22 found no app called Acequias or Telar; Sapo wasn't settled, and an old iPhone app was called Chin. Search Google Play for each before its first upload.
+- Everything stays local. Creating GitHub repos, pushing and publishing wait for Juan, each time.
+- What Juan finds playing Teros' release candidate goes into Acequias, which shares its trail and daily.
 
 ## Release process (per game)
 
@@ -266,6 +278,7 @@ The order after #2 is not fixed; quick releases can slot in between bigger ones.
 - **2026-11-23 Licenses:** MIT for code, CC BY-NC 4.0 for art and sound, name and logo not licensed.
 - **2026-11-24 Art direction:** banknote engraving after the bills' chibi vignettes (see Art direction); no pixel art, no carpincho.
 - **2026-11-24 Colour and size:** one ink per drawing with no tints, each subject its own ink; a simple level of detail for 40 px and below.
+- **2026-12-22 Next games:** Acequias, Chin, Telar and Sapo, to release candidates (see the batch section).
 - **2026-11-30 Moneditas exception:** Moneditas (#2, the merge game) shows real Argentine coin and bill values, written small, on deliberately simplified pieces (one motif each, no portraits). Real layouts, portraits, BCRA marks, seals and security features stay forbidden. The rule holds for every other game. See `~/src/moneditas/docs/superpowers/specs/2026-11-30-moneditas-design.md`.
 
 ## Still open
