@@ -157,16 +157,15 @@ Last reviewed: 2026-11-30.
 Designs approved and reviewed 2026-12-22; how they're built: the batch section of the
 [portfolio design](superpowers/specs/2026-11-21-portfolio-design.md).
 
-- [ ] **The sound engine (Payada) and the art engine come first** (Juan, 2026-12-22); the other games
-      wait for them, and so do Acequias' final art and sound.
+- [x] **The sound engine (Payada) and the art engine come first** (Juan, 2026-12-22). Both are done, and
+      Teros and Acequias use them.
   - [x] The art look is settled (2026-12-22): traced engraving, in the portfolio design's Art direction.
         The kit has the tracing helpers and the reference; the `game-art` skill says how to use them.
         **The art engine is done**; what each game draws is that game's work.
 - [x] Acequias: playable version, plain shapes and no sound (2026-12-22, `~/src/acequias`, local only).
   - [x] Juan played it (2026-12-22): works as a first pass. Next: final art and sound, once the engines are ready.
   - [x] Art approved and in the game (2026-12-22). Left for the release candidate: the small vines on a real phone, icon and store material.
-  - [ ] Sound made with Payada and in the game (2026-12-22): a tonada, and effects of wood, water and leaves. Waiting for Juan's ears.
-  - [x] Sound, made with Payada: "fine for now" (Juan, 2026-12-22).
+  - [x] Sound made with Payada and in the game (2026-12-22): a tonada, and effects of wood, water and leaves. Juan: "fine for now".
 - [ ] Chin: playable version.
 - [ ] Telar: playable version.
 - [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
