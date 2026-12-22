@@ -145,7 +145,7 @@ Last reviewed: 2026-11-30.
 - [x] Juan tried the tutorial, sound and music on the web build (2026-12-22): approved.
 - [ ] Release candidate built (2026-12-21), local only: Juan plays it, then the steps in its
       `docs/release-checklist.md`.
-- [ ] Check the 10×10 boards (nest 106 on) on a real phone; if taps miss, those 15 become 9×9.
+- [x] The 10×10 boards (nest 106 on) work on Juan's phone (2026-12-22): they stay.
 
 - [ ] With its next kit sync (v0.10.0 or later): delete its `tools/art/trace.mjs` and import `tracer`,
       `frame` and `spot` from the kit's `art/trace.mjs`. `tests/tools/test_art.sh` must still pass (its
