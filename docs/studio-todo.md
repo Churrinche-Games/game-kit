@@ -136,3 +136,15 @@ Last reviewed: 2026-11-30.
 - [ ] Release candidate built (2026-12-21), local only: Juan plays it, then the steps in its
       `docs/release-checklist.md`.
 - [ ] Check the 10×10 boards (nest 106 on) on a real phone; if taps miss, those 15 become 9×9.
+
+## The December 2026 batch
+
+Designs approved and reviewed 2026-12-22; how they're built: the batch section of the
+[portfolio design](superpowers/specs/2026-11-21-portfolio-design.md).
+
+- [ ] Juan: approve or change Fogón, the sound engine (its design is waiting), and settle the art
+      tool's look. Final art and sound of all four games wait for them.
+- [ ] Acequias: playable version, plain shapes and no sound.
+- [ ] Chin: playable version.
+- [ ] Telar: playable version.
+- [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
