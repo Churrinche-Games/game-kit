@@ -22,6 +22,7 @@ Every Churrinche game repo is created by `~/src/game-kit/tools/new-game.sh`. It 
 8. **Next: the game's design,** with superpowers:brainstorming. Save it at exactly the path the new CLAUDE.md links (`docs/superpowers/specs/<creation date>-<slug>-design.md`), even if it is written on a later day. No game code before the design.
    - **Start the design with the core moment:** a `## Core moment` section right after Intent, which says in one sentence what the player does again and again that is fun on its own, and how it pays off. Test it: would a 15-second clip of it, muted, with no explanation, make someone want to play? If not, rework the moment before the rules around it. Everything else in the design serves this moment. It is also what the game's clip shows (`~/src/game-kit/docs/gameplay-clip.md`).
    - **Art comes from the kit's art engine** (the `game-art` skill): subjects traced from CC0 or public domain photos, then engraved. In the design, list each subject, its pose and the smallest size it's seen at.
+   - **Sound comes from Payada Sound Engine** (the `game-sound` skill). In the design, list each effect and when it's heard, and what the music should feel like; name any sound its library doesn't have yet.
 
 ## Quick reference
 

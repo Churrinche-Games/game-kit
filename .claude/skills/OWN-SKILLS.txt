@@ -2,3 +2,4 @@
 game-art
 new-game
 release-game
+game-sound

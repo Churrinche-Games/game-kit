@@ -2,8 +2,10 @@
 
 All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
-## Unreleased
+## 0.10.0 — 2026-12-22
 
+- `KitSound.add_takes`: an effect can have several takes; `play` picks one, never the same twice in a row.
+- `game-sound` skill: how to make a game's music and effects with Payada Sound Engine. `new-game` and the game template point to it. New games no longer synthesize sound.
 - `game-art` skill: how to make a game's drawings with the art engine. `new-game` and the game template point to it.
 - `art/trace.mjs`: `tracer` (traced parts, solid shapes, strokes and the eye, in photo units) and `spot`, so games don't copy them.
 - `tools/art/trace-grid.mjs`: the grid's numbers are drawn as lines, since `render_svg.gd` draws no text.

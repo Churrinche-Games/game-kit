@@ -22,6 +22,13 @@ tools/check.sh   # everything: import, GUT tests, shell tests, lint, format. Mus
 tools/export.sh web|aab|aab-release   # builds into build/; releases go through the kit's publish tool (release-game skill)
 ```
 
+Once the game has sound (Node 26; see the `game-sound` skill):
+
+```sh
+~/src/payada-sound-engine/bin/payada.mjs listen   # hear, balance and approve the sounds
+~/src/payada-sound-engine/bin/payada.mjs build    # rebuild them into src/sound
+```
+
 GUT exits 0 when a test script fails to parse, so use `tools/check.sh`, not bare GUT, to call something done.
 
 ## Architecture
@@ -43,6 +50,7 @@ docs/superpowers/      specs/ and plans/
 - Feature folders in `src/`; tests in `tests/` mirroring them. Pure logic in plain `RefCounted` scripts, out of nodes and scenes.
 - Static typing in GDScript everywhere.
 - Art is made with the kit's art engine (the `game-art` skill): real subjects traced from CC0 or public domain photos, then engraved (portfolio design, Art direction; reference `~/src/game-kit/tools/art/traced-study.html`).
+- Sound is performed from real recordings by Payada Sound Engine, never synthesized: follow `~/src/payada-sound-engine/docs/guide.md`. Recipes live in `sound/`, finished files in `src/sound/`; never edit a finished file.
 - Pin new dependencies to existing major versions; don't add a dependency when a few lines will do.
 - Keystores and passwords never enter the repo.
 - Never add co-author or AI attribution to commits or PRs.

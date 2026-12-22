@@ -156,3 +156,44 @@ func test_music_speed_stays_above_zero() -> void:
 	var sound := _sound()
 	sound.music_speed = 0.0
 	assert_gt(sound.music_speed, 0.0)
+
+
+func _playing(sound: KitSound, effect: StringName) -> AudioStream:
+	var now: float = sound.clock.call() + 1.0
+	sound.clock = func() -> float: return now
+	sound.play(effect)
+	return sound._last.get(effect)
+
+
+func test_takes_are_all_heard_and_never_twice_in_a_row() -> void:
+	var sound := _sound()
+	var takes: Array[AudioStream] = [_wav(), _wav(), _wav()]
+	sound.add_takes(&"step", takes)
+	var heard := {}
+	var last: AudioStream = null
+	for i in 60:
+		var stream := _playing(sound, &"step")
+		assert_ne(stream, last)
+		assert_has(takes, stream)
+		heard[stream] = true
+		last = stream
+	assert_eq(heard.size(), 3)
+
+
+func test_takes_are_announced_by_the_effect_name() -> void:
+	var sound := _sound()
+	sound.add_takes(&"step", [_wav(), _wav()] as Array[AudioStream])
+	watch_signals(sound)
+	sound.play(&"step")
+	assert_signal_emitted_with_parameters(sound, "played", [&"step"])
+
+
+func test_one_take_repeats_and_none_is_silent() -> void:
+	var sound := _sound()
+	var only := _wav()
+	sound.add_takes(&"one", [only] as Array[AudioStream])
+	sound.add_takes(&"none", [] as Array[AudioStream])
+	assert_eq([_playing(sound, &"one"), _playing(sound, &"one")], [only, only])
+	watch_signals(sound)
+	sound.play(&"none")
+	assert_signal_not_emitted(sound, "played")

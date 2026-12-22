@@ -2,7 +2,8 @@ class_name KitSound
 extends Node
 ## Sound effects (a few players, so quick effects overlap; a new effect takes a free player, or the
 ## one whose sound ends first, so a long fanfare isn't cut by quick effects) and one looping music
-## track, each with its own on/off switch. The game saves the switches.
+## track, each with its own on/off switch. The game saves the switches. An effect can have several
+## takes (Payada Sound Engine makes them): each play picks one, never the same twice in a row.
 
 signal played(name: StringName)
 
@@ -21,7 +22,10 @@ var music_speed := 1.0:
 		music_speed = maxf(0.1, value)
 		_music.pitch_scale = music_speed
 
+## Every effect's takes: StringName to Array[AudioStream].
 var _effects := {}
+## The take each effect played last.
+var _last := {}
 var _players: Array[AudioStreamPlayer] = []
 ## When each player's current sound ends, in clock seconds.
 var _ends: Array[float] = []
@@ -40,11 +44,15 @@ func _init() -> void:
 
 
 func add_effect(effect: StringName, stream: AudioStream) -> void:
-	_effects[effect] = stream
+	add_takes(effect, [stream] as Array[AudioStream])
+
+
+func add_takes(effect: StringName, takes: Array[AudioStream]) -> void:
+	_effects[effect] = takes
 
 
 func play(effect: StringName) -> void:
-	if not effects_on or not _effects.has(effect):
+	if not effects_on or _effects.get(effect, []).is_empty():
 		return
 	var now: float = clock.call()
 	var pick := 0
@@ -52,12 +60,19 @@ func play(effect: StringName) -> void:
 		if _ends[i] < _ends[pick]:
 			pick = i
 	var player := _players[pick]
-	var stream: AudioStream = _effects[effect]
+	var stream := _another_take(effect)
 	_ends[pick] = now + stream.get_length()
 	player.stream = stream
 	if player.is_inside_tree():
 		player.play()
 	played.emit(effect)
+
+
+func _another_take(effect: StringName) -> AudioStream:
+	var takes: Array[AudioStream] = _effects[effect]
+	var others := takes.filter(func(take: AudioStream) -> bool: return take != _last.get(effect))
+	_last[effect] = takes[0] if others.is_empty() else others.pick_random()
+	return _last[effect]
 
 
 ## The music loops; it starts now if music is on. A WAV imported without a loop has loop_end 0,

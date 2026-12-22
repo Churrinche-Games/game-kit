@@ -129,9 +129,11 @@ Rules:
 
 ## Sound
 
-- **Effects:** synthesized sfxr-style by a script into `.wav` files (committed with their generator), or with `AudioStreamGenerator` at runtime when that's simpler.
-- **Music:** short chiptune loops written as note sequences and rendered by the same script. Traditional rhythms (chacarera, zamba) and traditional melodies are fair game; modern recordings and arrangements are not.
-- **Fallback:** CC0 packs (Kenney, CC0 items on OpenGameArt/Freesound), credited anyway.
+- **Real recordings, not synthesis** (Juan, 2026-12-22: "more organic, more real"). Music and effects are performed by **Payada Sound Engine** (`~/src/payada-sound-engine`) from recordings we may use: CC0, public domain, CC BY with credit, the author's permission, or Juan's own. How: its `docs/guide.md`.
+- **Music:** traditional rhythms (milonga, chacarera, zamba) and traditional melodies are fair game; modern recordings and arrangements are not. At least two contrasting halves, and a part of its own for each instrument.
+- **Effects:** layers of recordings, in several takes, quieter than the music.
+- **Juan approves every sound** by ear, on Payada's listening page.
+- Released games keep their synthesized sound (`synth.mjs`) until each one is redone, with Juan's yes.
 - Every game has separate mute toggles for music and effects, saved locally.
 
 ## Stack: Godot 4
@@ -216,7 +218,7 @@ Not included: `addon-development` (editor plugins; our kit is runtime code), god
 - **More games screen:** a static list of the portfolio's games with their Play (or itch.io) links. The current game and unreleased games are hidden.
 - **Feedback:** opens an email with the game and version filled in ("Comentarios sobre X v…" / "Feedback on X v…"), plus a link to GitHub issues.
 - **Rating prompt:** Play In-App Review, asked once, after 3 wins and on the second session or later; never after a loss, never on first launch. Play build only.
-- **Sound:** effects player, music player, mute settings.
+- **Sound:** effects player (picks among an effect's takes), music player, mute settings.
 - **Settings and storage:** a small versioned save file in `user://`, tolerant of old and broken saves.
 - **i18n:** shared strings (es/en) and the language switch.
 - **Theme:** a shared Godot `Theme` base and palette slots each game fills.
@@ -276,7 +278,6 @@ How Acequias, Chin, Telar and Sapo are built. Juan chose release candidates over
 
 - Where the More games list lives in the kit and how a game marks itself as current.
 - Whether the feedback email is a dedicated address (needed before the first release; never Juan's personal address).
-- The exact sfx synth (script vs runtime) per sound.
 
 ## Decided with Juan
 
@@ -293,6 +294,7 @@ How Acequias, Chin, Telar and Sapo are built. Juan chose release candidates over
 - **2026-11-24 Art direction:** banknote engraving after the bills' chibi vignettes (see Art direction); no pixel art, no carpincho.
 - **2026-11-24 Colour and size:** one ink per drawing with no tints, each subject its own ink; a simple level of detail for 40 px and below.
 - **2026-12-22 Traced engraving:** realistic subjects traced from photos replace the chibi look for new games; released games aren't redrawn (see Art direction). The ceibo is allowed again.
+- **2026-12-22 Sound:** real recordings performed by Payada Sound Engine replace synthesis (see Sound).
 - **2026-12-22 Next games:** Acequias, Chin, Telar and Sapo, to release candidates (see the batch section).
 - **2026-11-30 Moneditas exception:** Moneditas (#2, the merge game) shows real Argentine coin and bill values, written small, on deliberately simplified pieces (one motif each, no portraits). Real layouts, portraits, BCRA marks, seals and security features stay forbidden. The rule holds for every other game. See `~/src/moneditas/docs/superpowers/specs/2026-11-30-moneditas-design.md`.
 
