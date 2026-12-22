@@ -152,7 +152,7 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
         The kit has the tracing helpers and the reference; they reach games with the next kit tag.
 - [x] Acequias: playable version, plain shapes and no sound (2026-12-22, `~/src/acequias`, local only).
   - [x] Juan played it (2026-12-22): works as a first pass. Next: final art and sound, once the engines are ready.
-  - [ ] Juan approves the art sheet (2026-12-22; branch `art`, images in its `build/art-sheet/`, local only).
+  - [x] Art approved and in the game (2026-12-22). Left for the release candidate: sound (Payada), the small vines on a real phone, icon and store material.
 - [ ] Chin: playable version.
 - [ ] Telar: playable version.
 - [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
