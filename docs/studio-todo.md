@@ -176,5 +176,6 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
   - [x] Effects, clearer medals and the icon (your hand against the puma's paw); Juan is fine with the sound (2026-12-23).
   - [x] Release candidate (2026-12-23): store graphics, screenshots, texts, clip and builds.
   - [ ] Juan plays it on a phone; then its `docs/release-checklist.md`, with their OK for each step.
-- [ ] Telar: playable version.
+- [x] Telar: playable version, all twelve weavings, plain shapes and no sound (2026-12-23, `~/src/telar`, local only).
+  - [ ] Juan plays it: is the lesson clear without help, are the 10×10 cells large enough? Then the art sheet, sound, icon, store material.
 - [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
