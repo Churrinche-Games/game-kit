@@ -23,7 +23,9 @@ This repo is home base: work that spans repos starts here. Open items: [docs/stu
 - Studio contact: `churrinchegames@gmail.com`. Donations (itch.io builds and the site only, never Play): Cafecito, GitHub Sponsors, Ko-fi, itch.io pay-what-you-want; the links live in each game's `game_info.cfg` `[support]`, the kit template, the site and `FUNDING.yml`.
 - Play signing: upload key at `~/keys/churrinche-upload.jks` (alias `churrinche-upload`). Ask Juan for the password with a secret prompt (file delivery), pass it through the environment, and delete the file right after the build.
 - A game's first Google Play release: fill the Console in the order of [docs/play-first-release.md](docs/play-first-release.md).
-- itch.io uploads go through butler (`~/.local/bin/butler`).
+- itch.io uploads go through butler (`~/.local/bin/butler`). butler can't change page settings. For a new page, before
+  asking Juan to do them by hand: have Juan sign in to itch.io in the T3 browser, then set them there. After the first upload: played in the
+  browser, download hidden, viewport 540×960, mobile friendly in portrait, fullscreen button, no scrollbars. The default is a 640×360 frame.
 - Juan approves designs but doesn't review implementation plans: write the plan, mention its path, then build.
 - Game updates go out through `tools/publish/publish.mjs` (the `release-game` skill): `--plan` first, Juan's yes, then the run. That yes is his OK to push that game's `main` and tag for that release only.
 
