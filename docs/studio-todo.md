@@ -168,6 +168,7 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
   - [x] Sound made with Payada and in the game (2026-12-22): a tonada, and effects of wood, water and leaves. Juan: "fine for now".
   - [x] Icon (Juan's choice: a vine where a channel ends), win facts with their sources, store graphics, texts, clip and builds (2026-12-22). Next: `~/src/acequias/docs/release-checklist.md`.
 - [x] Chin: playable version, plain shapes and no sound (2026-12-22, `~/src/chin`, local only).
-  - [ ] Juan plays it: is it fun, and are the four rivals' speeds right? Then the art sheet and the sound.
+  - [x] Juan played it (2026-12-23): the mechanics are fine. The practice, the Chin and "nobody can play" were polished the same day.
+  - [ ] Juan checks the polish. Then the art sheet and the sound.
 - [ ] Telar: playable version.
 - [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
