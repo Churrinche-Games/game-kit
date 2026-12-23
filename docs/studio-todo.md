@@ -173,6 +173,7 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
   - [x] Juan played it (2026-12-23): the mechanics are fine. The practice, the Chin and "nobody can play" were polished the same day.
   - [x] Art (2026-12-23): criollo deck (sun, mate, facón, club), four engraved rivals, their paws, the blue tear. Juan: "very good, I like it very much".
   - [x] Sound made with Payada and in the game (2026-12-23): a malambo and the table's effects.
-  - [ ] Juan listens. Then the icon, store material and builds.
+  - [x] Effects, clearer medals and the icon (your hand against the puma's paw); Juan is fine with the sound (2026-12-23).
+  - [ ] Store material and builds.
 - [ ] Telar: playable version.
 - [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
