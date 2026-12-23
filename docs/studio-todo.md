@@ -144,8 +144,8 @@ Last reviewed: 2026-11-30.
 - [x] Tutorial (2026-12-22): a guided first board on first launch and from How to play, free
       Next step on boards 1–8, automatic light footprints. Store screenshots and clips redone.
 - [x] Juan tried the tutorial, sound and music on the web build (2026-12-22): approved.
-- [ ] Release candidate approved by Juan (2026-12-22), local only. Next: the steps in its
-      `docs/release-checklist.md`.
+- [x] On itch.io (public 2026-12-23), GitHub, and its privacy policy on the site.
+- [ ] Google Play: steps 3 to 5 of its `docs/release-checklist.md`. Then the site's home page and More games.
 - [x] The 10×10 boards (nest 106 on) work on Juan's phone (2026-12-22): they stay.
 
 - [ ] With its next kit sync (v0.10.0 or later): delete its `tools/art/trace.mjs` and import `tracer`,
