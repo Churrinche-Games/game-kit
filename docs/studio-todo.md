@@ -145,7 +145,8 @@ Last reviewed: 2026-11-30.
       Next step on boards 1–8, automatic light footprints. Store screenshots and clips redone.
 - [x] Juan tried the tutorial, sound and music on the web build (2026-12-22): approved.
 - [x] On itch.io (public 2026-12-23), GitHub, and its privacy policy on the site.
-- [ ] Google Play: steps 3 to 5 of its `docs/release-checklist.md`. Then the site's home page and More games.
+- [ ] Google Play: app created, store page filled in, signed 0.1.0 bundle built (2026-12-23). Left: the Console forms, an
+      internal test on a phone, production. Then the site's home page and More games.
 - [x] The 10×10 boards (nest 106 on) work on Juan's phone (2026-12-22): they stay.
 
 - [ ] With its next kit sync (v0.10.0 or later): delete its `tools/art/trace.mjs` and import `tracer`,
