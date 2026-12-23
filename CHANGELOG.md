@@ -2,6 +2,10 @@
 
 All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
+## Unreleased
+
+- `KitSheet`: a drag that starts on a button, link, switch or choice now scrolls a long sheet, without pressing it. Before, only a drag on the text or the gaps did.
+
 ## 0.10.0 — 2026-12-22
 
 - `KitSound.add_takes`: an effect can have several takes; `play` picks one, never the same twice in a row.

@@ -10,6 +10,8 @@ const MARGIN := 32
 const BUTTON_H := 96.0
 ## The panel is at most this share of the parent's height; longer content scrolls.
 const MAX_HEIGHT := 0.9
+## How far a finger moves before it scrolls instead of tapping the row under it.
+const DRAG_START := 16
 
 ## Where the panel may sit, in the sheet's coordinates (the device safe area); empty = the whole
 ## sheet.
@@ -89,6 +91,7 @@ func add_check(text: String, value: bool, on_toggle: Callable) -> CheckButton:
 	check.text = text
 	check.button_pressed = value
 	check.focus_mode = Control.FOCUS_NONE
+	check.mouse_filter = Control.MOUSE_FILTER_PASS  # a drag on it scrolls the sheet
 	check.custom_minimum_size = Vector2(0, BUTTON_H)
 	# Long labels (longer in some languages) wrap instead of widening the panel off screen.
 	check.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -161,6 +164,7 @@ func _new_button(text: String) -> Button:
 	var b := Button.new()
 	b.text = text
 	b.focus_mode = Control.FOCUS_NONE
+	b.mouse_filter = Control.MOUSE_FILTER_PASS  # a drag on it scrolls the sheet
 	b.custom_minimum_size = Vector2(0, BUTTON_H)
 	b.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	return b
@@ -186,6 +190,8 @@ func _place() -> void:
 		_box.custom_minimum_size.x = inner
 	var content := _box.get_combined_minimum_size().y + MARGIN * 2
 	var height := minf(content, area.size.y * MAX_HEIGHT)
+	# With nothing to scroll, a tap that slides must not turn into a drag: that would cancel it.
+	_scroll.scroll_deadzone = DRAG_START if content > height else ceili(size.y)
 	var rect := Rect2(
 		(area.position + (area.size - Vector2(width, height)) / 2).floor(), Vector2(width, height)
 	)
