@@ -16,7 +16,8 @@ static func about(sheet: KitSheet, info: KitGameInfo, on_licenses: Callable) -> 
 	sheet.add_button(_t("KIT_CLOSE"))
 
 
-## Godot's license, then every engine component with its copyright lines and license.
+## Godot's license, then every engine component with its copyright lines and license name, then the
+## full text of each of those licenses.
 static func licenses(sheet: KitSheet) -> void:
 	sheet.add_title(_t("KIT_LICENSES"))
 	sheet.add_text("Godot Engine\n" + Engine.get_license_text())
@@ -27,6 +28,9 @@ static func licenses(sheet: KitSheet) -> void:
 				lines.append("© " + line)
 			lines.append(part.license)
 		sheet.add_text("\n".join(lines))
+	var texts := Engine.get_license_info()
+	for license: String in texts:
+		sheet.add_text(license + "\n" + texts[license])
 	sheet.add_button(_t("KIT_CLOSE"))
 
 
