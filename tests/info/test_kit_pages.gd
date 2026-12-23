@@ -112,6 +112,32 @@ func test_licenses_mention_godot() -> void:
 	assert_string_contains(all, "FreeType")
 
 
+## The components only name their licenses; the texts follow them, one label each, before Close.
+func test_licenses_have_every_full_text() -> void:
+	var sheet := _sheet()
+	KitPages.licenses(sheet)
+	var expected: Array[String] = []
+	var info := Engine.get_license_info()
+	for license: String in info:
+		expected.append(license + "\n" + info[license])
+	assert_gt(expected.size(), 0)
+	expected.append("Close")
+	assert_eq(_texts(sheet).slice(-expected.size()), expected)
+
+
+func test_licenses_sheet_scrolls_inside_its_area_and_closes() -> void:
+	var sheet := _sheet()
+	var area := Rect2(0, 100, 720, 1100)
+	sheet.area_rect = area
+	KitPages.licenses(sheet)
+	await wait_process_frames(3)
+	assert_true(area.encloses(sheet.panel().get_rect()), str(sheet.panel().get_rect()))
+	var scroll: ScrollContainer = sheet.find_children("*", "ScrollContainer", true, false)[0]
+	assert_gt(scroll.get_v_scroll_bar().max_value, scroll.size.y)
+	_button(sheet, "Close").pressed.emit()
+	assert_false(sheet.is_inside_tree())
+
+
 func test_more_games_sheet_has_a_link_per_game() -> void:
 	var sheet := _sheet()
 	KitPages.more_games(sheet, "moneditas", &"play")
