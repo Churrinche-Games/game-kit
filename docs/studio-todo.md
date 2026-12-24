@@ -180,4 +180,5 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
   - [x] Juan played it and saw the art (2026-12-23): taps instead of two buttons, hints that only explain, the llama beside the loom.
   - [x] Sound made with Payada and in the game (2026-12-23): a slow huayno and the loom's effects.
   - [ ] Juan listens (in the game), and tries the 10×10 cells on a real phone. Then icon, store material.
-- [ ] Sapo: the flick test on Juan's phone, before anything else in the game.
+- [ ] Sapo: the throw is built (2026-12-23, `~/src/sapo`, local only), with three feels to compare.
+  - [ ] Juan tries it on a phone, before anything else in the game.
