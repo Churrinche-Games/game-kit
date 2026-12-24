@@ -180,7 +180,8 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
   - [x] Juan played it and saw the art (2026-12-23): taps instead of two buttons, hints that only explain, the llama beside the loom.
   - [x] Sound made with Payada and in the game (2026-12-23): a slow huayno and the loom's effects.
   - [x] Juan approved the sound, playing on a phone (2026-12-24).
-  - [ ] 10×10 cells on a real phone. Then icon, store material.
+  - [x] Release candidate (2026-12-24): the icon (the woven llama), store graphics, screenshots, texts, clip and builds.
+  - [ ] Juan tries the 10×10 cells and the Android build on a phone; then its `docs/release-checklist.md`, with their OK for each step.
 - [ ] Sapo: the throw is built (2026-12-23, `~/src/sapo`, local only), with three feels to compare.
   - [x] Juan tried it (2026-12-24): too flat, no reason to go on, the mill belongs in front of the toad. Rebuilt the same day: deep view, a real table's layout, matches against a rival, slow motion.
   - [ ] Juan tries it again, before anything else in the game.
