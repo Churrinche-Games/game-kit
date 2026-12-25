@@ -10,19 +10,24 @@ Nothing of the batch is pushed or published, and the four games have no GitHub r
 
 | Game | Repo, commit | State | Waiting for |
 |---|---|---|---|
-| Acequias | `~/src/acequias`, `main` `d6417a4` | release candidate | Juan tries the Android build |
-| Chin | `~/src/chin`, `main` `b9c99b7` | release candidate, all approved in the browser | Juan tries the Android build |
-| Telar | `~/src/telar`, `main` `cf59694` | release candidate; rules, art, sound and icon approved | the answers below |
+| Acequias | `~/src/acequias`, `main` `d6417a4` | release candidate | the last phone checks, below |
+| Chin | `~/src/chin`, `main` `70d1cb9` | release candidate; the slap changed on 2026-12-25 | Juan tries the slap again |
+| Telar | `~/src/telar`, `main` `cf59694` | release candidate; rules, art, sound and icon approved | the last phone checks, below |
 | Sapo | `~/src/sapo`, branch **`engraved-look`** `35188bc` | only the throw and a match | the answers below |
 
-No Android build of the four has been tried on a real phone yet.
+Juan ran the Android builds of Acequias, Chin and Telar on their phone (2026-12-25): icons, smoothness and
+sound are fine.
 
 ## What Juan has to answer
 
-**Telar**
-1. The Android build: icon, smoothness, sound, and that progress is kept after closing it.
+**Acequias, Chin and Telar:** is progress still there after closing the game, and does the back button do
+what they expect?
 
-Settled on 2026-12-25: the 10×10 cells stay, and Juan approved the store material and the remade clip's pace (it solves its paño by logic). Changed the same day, after they played: the llama wears the cloth in progress; rows and columns
+**Chin:** do the slaps feel right now? Juan felt some got lost. In simulated duels, about one in four slaps on
+equal cards fell on small piles (the rule ignores them) and nothing showed it. Now every slap that doesn't count
+says why. `build/android/chin.aab` is from before.
+
+**Telar:** nothing else. Settled on 2026-12-25: the 10×10 cells stay, and Juan approved the store material and the remade clip's pace (it solves its paño by logic). Changed the same day, after they played: the llama wears the cloth in progress; rows and columns
 are easier to follow (bands behind the numbers, clearer lines, the finger's whole row and column lit); long
 titles shrink instead of being cut. Juan finds the rows and columns "a little better"; if they come up again, carry the
 bands on faintly across the board. `build/android/telar.aab` is from
@@ -32,8 +37,6 @@ before them: the release build replaces that file.
 1. Does the new table feel fair, the rival included?
 2. When a match ends, do they want another? This decides whether the full game is built.
 3. Is the engraved look the final one? They like it, but haven't said so outright.
-
-**Acequias and Chin:** the Android build, as in Telar 1.
 
 ## What comes next
 
