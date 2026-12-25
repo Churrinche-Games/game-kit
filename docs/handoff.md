@@ -12,30 +12,29 @@ Nothing of the batch is pushed or published, and the four games have no GitHub r
 |---|---|---|---|
 | Acequias | `~/src/acequias`, `main` `d6417a4` | release candidate | Juan tries the Android build |
 | Chin | `~/src/chin`, `main` `b9c99b7` | release candidate, all approved in the browser | Juan tries the Android build |
-| Telar | `~/src/telar`, `main` `22ca41f` | release candidate; rules, art, sound and icon approved | the three answers below |
-| Sapo | `~/src/sapo`, branch **`engraved-look`** `35188bc` | only the throw and a match | the three answers below |
+| Telar | `~/src/telar`, `main` `cf59694` | release candidate; rules, art, sound and icon approved | the answers below |
+| Sapo | `~/src/sapo`, branch **`engraved-look`** `35188bc` | only the throw and a match | the answers below |
 
 No Android build of the four has been tried on a real phone yet.
 
 ## What Juan has to answer
 
 **Telar**
-1. Are the 10×10 cells comfortable to tap (weavings 6 and on)? If they're too small: 8×8, and seven
-   cloths are redrawn.
-2. The Android build: icon, smoothness, sound, and that progress is kept after closing it.
-3. The final store material in `build/store/`: icon with the whole llama, clip, banners, screenshots,
-   and the names "Telar: nonogramas tejidos" and "Telar: Woven Nonograms".
+1. The Android build: icon, smoothness, sound, and that progress is kept after closing it.
+2. The remade clip, `build/store/clip-<lang>.mp4`: it solves its paño by logic, not row by row.
 
-On 2026-12-25 Juan was playing it and noticed the llama wore the wrong cloth when a paño was finished.
-Now it wears the one in progress; Juan hasn't seen the change yet. `build/android/telar.aab` is from before
-it: the release build replaces that file.
+Settled on 2026-12-25: the 10×10 cells stay, and Juan approved the store material (before the clip was
+remade). Changed the same day, after they played: the llama wears the cloth in progress; rows and columns
+are easier to follow (bands behind the numbers, clearer lines, the finger's whole row and column lit); long
+titles shrink instead of being cut. Juan hasn't tried these on a phone. `build/android/telar.aab` is from
+before them: the release build replaces that file.
 
 **Sapo** (Juan hasn't played `35188bc`, the table with the toad in the middle)
 1. Does the new table feel fair, the rival included?
 2. When a match ends, do they want another? This decides whether the full game is built.
 3. Is the engraved look the final one? They like it, but haven't said so outright.
 
-**Acequias and Chin:** the Android build, as in Telar 2.
+**Acequias and Chin:** the Android build, as in Telar 1.
 
 ## What comes next
 
@@ -61,7 +60,7 @@ node tools/try/web-shots.mjs https://localhost:8003 <out prefix> 140,258 300,262
 ```
 
 - The phone warns about the certificate once: go on anyway. Godot's web builds need HTTPS.
-- **Telar with every weaving open** (for the 10×10 question): copy the repo to a temporary folder
+- **Telar with every weaving open**: copy the repo to a temporary folder
   (without `.git`, `.godot`, `build`), run `patch -p1 < tools/try/unlocked.patch` there, export and serve
   that copy. It keeps its own save file. Never apply the patch in the repo.
 - **Sapo's throws are recorded** when it's played from `serve.py`: each one is a request,
