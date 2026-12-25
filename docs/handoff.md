@@ -5,8 +5,10 @@ each game's `CLAUDE.md` and design have the rest. Update or delete this file whe
 
 ## Where each game stands
 
-Nothing of the batch is pushed or published, and the four games have no GitHub repo yet. The kit's
-`main` also has unpushed commits. Pushing needs Juan's yes, each time.
+Acequias, Chin and Telar are public on GitHub since 2026-12-25 (`Churrinche-Games/acequias`, `chin`, `telar`),
+with Juan's yes, and the kit's `main` was pushed the same day. No store has them yet. Their privacy pages are
+committed in the site's repo, not pushed: pushing them is step 2. Sapo has no GitHub repo. Pushing needs Juan's
+yes, each time.
 
 | Game | Repo, commit | State | Waiting for |
 |---|---|---|---|
