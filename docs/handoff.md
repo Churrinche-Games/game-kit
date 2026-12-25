@@ -6,15 +6,16 @@ each game's `CLAUDE.md` and design have the rest. Update or delete this file whe
 ## Where each game stands
 
 Acequias, Chin and Telar are public on GitHub since 2026-12-25 (`Churrinche-Games/acequias`, `chin`, `telar`),
-with Juan's yes, and the kit's `main` was pushed the same day. No store has them yet. Their privacy pages are
-committed in the site's repo, not pushed: pushing them is step 2. Sapo has no GitHub repo. Pushing needs Juan's
+with Juan's yes, and the kit's `main` was pushed the same day. Their privacy pages are live
+on the site since the same day. No store has them yet: next is Google Play, one game at a time, Acequias first.
+Sapo has no GitHub repo. Pushing needs Juan's
 yes, each time.
 
 | Game | Repo, commit | State | Waiting for |
 |---|---|---|---|
-| Acequias | `~/src/acequias`, `main` `d6417a4` | release candidate | Juan's yes to publish |
-| Chin | `~/src/chin`, `main` `70d1cb9` | release candidate; the slap changed on 2026-12-25 | Juan's yes to publish |
-| Telar | `~/src/telar`, `main` `cf59694` | release candidate; rules, art, sound and icon approved | Juan's yes to publish |
+| Acequias | `~/src/acequias`, `main` `d6417a4` | release candidate | Google Play (its checklist, step 3) |
+| Chin | `~/src/chin`, `main` `70d1cb9` | release candidate; the slap changed on 2026-12-25 | Google Play (its checklist, step 3) |
+| Telar | `~/src/telar`, `main` `cf59694` | release candidate; rules, art, sound and icon approved | Google Play (its checklist, step 3) |
 | Sapo | `~/src/sapo`, branch **`engraved-look`** `35188bc` | only the throw and a match | the answers below |
 
 Juan ran the Android builds of Acequias, Chin and Telar on their phone (2026-12-25): icons, smoothness and
