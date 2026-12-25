@@ -21,12 +21,11 @@ No Android build of the four has been tried on a real phone yet.
 
 **Telar**
 1. The Android build: icon, smoothness, sound, and that progress is kept after closing it.
-2. The remade clip, `build/store/clip-<lang>.mp4`: it solves its paño by logic, not row by row.
 
-Settled on 2026-12-25: the 10×10 cells stay, and Juan approved the store material (before the clip was
-remade). Changed the same day, after they played: the llama wears the cloth in progress; rows and columns
+Settled on 2026-12-25: the 10×10 cells stay, and Juan approved the store material and the remade clip's pace (it solves its paño by logic). Changed the same day, after they played: the llama wears the cloth in progress; rows and columns
 are easier to follow (bands behind the numbers, clearer lines, the finger's whole row and column lit); long
-titles shrink instead of being cut. Juan hasn't tried these on a phone. `build/android/telar.aab` is from
+titles shrink instead of being cut. Juan finds the rows and columns "a little better"; if they come up again, carry the
+bands on faintly across the board. `build/android/telar.aab` is from
 before them: the release build replaces that file.
 
 **Sapo** (Juan hasn't played `35188bc`, the table with the toad in the middle)
