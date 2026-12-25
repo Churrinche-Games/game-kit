@@ -74,6 +74,7 @@ tests/                   GUT tests mirroring addons/churrinche_kit; tests/art/ a
 .claude/skills/          vetted third-party skills (vendored) + our own (OWN-SKILLS.txt); _licenses/
 templates/game/          the game template new-game.sh copies ({{NAME}}, {{SLUG}}, {{PACKAGE}}, {{KIT_TAG}}, {{DATE}})
 tools/                   check.sh, vendor.sh + vendor.lock, sync-kit.sh, new-game.sh, art/ (trace-grid.mjs: measuring grid and outline check over a photo; traced-study: style reference)
+  try/                   serve.py (a game on the local network, to try it on a phone), web-shots.mjs (does a web build run?); see docs/handoff.md
   publish/               the publishing tool (Play API, butler, gh), built-in Node only; tests in tests/publish/
 docs/superpowers/        specs/ and plans/
 THIRD_PARTY.md           every vendored item with source, ref and license
