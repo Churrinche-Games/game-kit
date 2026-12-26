@@ -62,7 +62,9 @@ first release too): `node tools/publish/listing.mjs ~/src/<game> --plan`, Juan's
 It reads `docs/store/listing.<lang>.md`, the links in `docs/store/youtube.md` and the images in
 `build/store/`, and sends only what differs. Adding a language is adding its `listing.<lang>.md`;
 without images of its own it shows the default language's. It leaves the changes in Publishing
-overview; `--review` sends them for review, with everything else waiting there. Left for the Console: the desktop
+overview; `--review` sends them for review, with everything else waiting there. For a new app Play can't leave changes
+unsent and the tool stops; use `--review` ONLY while Publishing overview says the review is locked (setup
+unfinished, no bundle), so before the rating form and the release. Left for the Console: the desktop
 screenshots and the "made with AI" tick. Save and close the listing page in the Console before a run.
 
 By hand: fill the default language (es-419), then **Manage translations › Add your own translations**
