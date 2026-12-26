@@ -120,7 +120,9 @@ export function playClient({ keyFile, fetch = globalThis.fetch, now = () => Date
     },
 
     // Sends listingChanges' result in one edit: all of it goes live, or none of it.
-    async updateListings(pkg, changes) {
+    // Leaves the changes in Publishing overview unless `review`: a commit that sends, sends everything
+    // the app has waiting, a first release too.
+    async updateListings(pkg, changes, { review = false } = {}) {
       return withEdit(pkg, async (edit, upload) => {
         try {
           for (const { lang, text, images } of changes) {
@@ -135,7 +137,9 @@ export function playClient({ keyFile, fetch = globalThis.fetch, now = () => Date
               }
             }
           }
-          return await commit(edit);
+          if (review) return await commit(edit);
+          await call("POST", `${edit}:commit?changesNotSentForReview=true`);
+          return { notSentForReview: true };
         } catch (err) {
           await call("DELETE", edit).catch(() => {});
           throw err;

@@ -192,9 +192,32 @@ function iconChange() {
   return [{ lang: "en-US", text: { title: "Hello" }, images: { icon: [{ file }] } }];
 }
 
+test("updateListings leaves everything unsent unless it's told to send for review", async () => {
+  // An app's commit sends all that is waiting, not only the listing: an unreleased game went to review once.
+  const unsent = `POST ${BASE}/edits/e1:commit?changesNotSentForReview=true`;
+  const { fetch, calls } = fakeFetch(listingRoutes({ [unsent]: {} }));
+  const r = await playClient({ keyFile: keyFile(), fetch }).updateListings("com.churrinche.demo", iconChange());
+  assert.deepEqual(r, { notSentForReview: true });
+  assert.deepEqual(calls().filter((c) => c.url.includes(":commit")).map((c) => `${c.method} ${c.url}`), [unsent]);
+});
+
+test("updateListings discards the edit when Play can't leave it unsent, instead of sending it", async () => {
+  const { fetch, calls } = fakeFetch(
+    listingRoutes({
+      [`POST ${BASE}/edits/e1:commit?changesNotSentForReview=true`]: {
+        status: 400,
+        body: { error: { message: "The query parameter changesNotSentForReview must not be set." } },
+      },
+    }),
+  );
+  await assert.rejects(playClient({ keyFile: keyFile(), fetch }).updateListings("com.churrinche.demo", iconChange()), /must not be set/);
+  assert.equal(calls().some((c) => c.url.endsWith(":commit")), false);
+  assert.equal(`${calls().at(-1).method} ${calls().at(-1).url}`, `DELETE ${BASE}/edits/e1`);
+});
+
 test("updateListings writes the texts, replaces the images in order and commits once", async () => {
   const { fetch, calls } = fakeFetch(listingRoutes());
-  const r = await playClient({ keyFile: keyFile(), fetch }).updateListings("com.churrinche.demo", iconChange());
+  const r = await playClient({ keyFile: keyFile(), fetch }).updateListings("com.churrinche.demo", iconChange(), { review: true });
   assert.deepEqual(r, { notSentForReview: false });
   assert.deepEqual(calls().map((c) => `${c.method} ${c.url.split("/edits")[1]}`), [
     "POST ", "PUT /e1/listings/en-US", "DELETE /e1/listings/en-US/icon",

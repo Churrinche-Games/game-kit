@@ -5,7 +5,8 @@ each game's `CLAUDE.md` and design have the rest. Update or delete this file whe
 
 ## Where each game stands
 
-**2026-12-26:** Acequias 0.1.0 is complete in the Play Console, not sent for review (needs Juan's yes). Kit v0.11.0
+**2026-12-26:** Acequias 0.1.0 is in Google's review since 2026-12-26 (the listing tool sent it by mistake; Juan
+chose to leave it) and goes live by itself if approved. Its clips are on YouTube, unlisted. Kit v0.11.0
 (About links the privacy policy) is tagged locally, not pushed, and synced into Acequias only: Chin and Telar need it,
 with `privacy_url` in their `game_info.cfg`, before their release build. Juan accepts the Console's routine boxes for
 those two as well. Then: itch.io, `KitGames`, and the studio's home page.

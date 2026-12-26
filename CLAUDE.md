@@ -42,7 +42,7 @@ tools/vendor.sh   # re-copy third-party code from the pinned refs in tools/vendo
 tools/new-game.sh <slug> "<Name>"   # create ~/src/<slug> from the newest kit tag (see the new-game skill)
 tools/sync-kit.sh [--force] <tag> ~/src/<game>   # vendor a kit tag into a game (refuses over local edits; does not commit)
 node tools/publish/publish.mjs ~/src/<game> <version> [--track internal] [--plan]   # release a game update (see the release-game skill; Node 26)
-node tools/publish/listing.mjs ~/src/<game> [--lang es-419,en-US] [--plan]   # fill in the Google Play listing, every language (--plan first, Juan's yes, then the run)
+node tools/publish/listing.mjs ~/src/<game> [--lang es-419,en-US] [--review] [--plan]   # (--review also sends all that is waiting for review) fill in the Google Play listing, every language (--plan first, Juan's yes, then the run)
 ```
 
 The pieces, if you need one alone (`GODOT` defaults to `/Applications/Godot.app/Contents/MacOS/Godot`):
