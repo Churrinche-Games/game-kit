@@ -2,8 +2,11 @@
 
 All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
-## Unreleased
+## 0.11.0 — 2026-12-26
 
+- KitPages: About links the privacy policy, from `privacy_url` in `game_info.cfg` (no link without it).
+  Google Play asks for the link inside the app. Add the line to a game's `game_info.cfg` when syncing.
+- KitPages: the third-party licenses page has every license's full text.
 - `KitSheet`: a drag that starts on a button, link, switch or choice now scrolls a long sheet, without pressing it. Before, only a drag on the text or the gaps did.
 
 ## 0.10.0 — 2026-12-22

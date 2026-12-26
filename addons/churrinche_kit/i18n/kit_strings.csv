@@ -8,6 +8,7 @@ KIT_ABOUT,Acerca de,About
 KIT_VERSION,Versión %s,Version %s
 KIT_BY,Un juego de Churrinche Games,A Churrinche Games game
 KIT_SOURCE,Código fuente en GitHub,Source code on GitHub
+KIT_PRIVACY,Política de privacidad,Privacy policy
 KIT_LICENSE_TEXT,"El código es libre (licencia MIT). El arte y el sonido son CC BY-NC 4.0: podés compartirlos dando crédito, sin fines comerciales. El nombre y el logo no están licenciados.","The code is free software (MIT license). The art and sound are CC BY-NC 4.0: share them with credit, not commercially. The name and logo are not licensed."
 KIT_MADE_WITH,Hecho con Godot Engine,Made with Godot Engine
 KIT_LICENSES,Licencias de terceros,Third-party licenses

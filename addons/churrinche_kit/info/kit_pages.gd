@@ -10,6 +10,8 @@ static func about(sheet: KitSheet, info: KitGameInfo, on_licenses: Callable) -> 
 	sheet.add_text(_t("KIT_BY"))
 	if info.repo_url:
 		sheet.add_link(_t("KIT_SOURCE"), info.repo_url)
+	if info.privacy_url:
+		sheet.add_link(_t("KIT_PRIVACY"), info.privacy_url)
 	sheet.add_text(_t("KIT_LICENSE_TEXT"))
 	sheet.add_text(_t("KIT_MADE_WITH"))
 	sheet.add_action(_t("KIT_LICENSES"), on_licenses)

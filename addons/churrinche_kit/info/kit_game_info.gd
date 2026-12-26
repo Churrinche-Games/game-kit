@@ -2,7 +2,7 @@ class_name KitGameInfo
 extends RefCounted
 ## What the shared pages need to know about a game, read from its res://game_info.cfg:
 ##
-##   [game]     name="…"  repo_url="https://github.com/…"
+##   [game]     name="…"  repo_url="https://github.com/…"  privacy_url="https://…"
 ##   [feedback] email="…"            (empty until the game has a feedback address)
 ##   [support]  links=[["Ko-fi", "https://…"], …]   (shown only in itch.io builds)
 ##
@@ -13,6 +13,7 @@ const PATH := "res://game_info.cfg"
 var name := ""
 var version := ""
 var repo_url := ""
+var privacy_url := ""
 var feedback_email := ""
 var support_links: Array[Dictionary] = []
 
@@ -31,6 +32,7 @@ static func from_file(path: String = PATH, version_override: String = "") -> Kit
 		return info
 	info.name = str(cfg.get_value("game", "name", ""))
 	info.repo_url = str(cfg.get_value("game", "repo_url", "")).trim_suffix("/")
+	info.privacy_url = str(cfg.get_value("game", "privacy_url", ""))
 	info.feedback_email = str(cfg.get_value("feedback", "email", ""))
 	var links: Variant = cfg.get_value("support", "links", [])
 	if links is Array:

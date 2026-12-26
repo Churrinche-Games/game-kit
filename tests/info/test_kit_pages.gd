@@ -56,6 +56,16 @@ func test_about_has_version_and_source() -> void:
 	assert_eq(calls[0], 1)
 
 
+func test_about_links_the_privacy_policy_if_there_is_one() -> void:
+	var sheet := _sheet()
+	KitPages.about(sheet, KitGameInfo.from_file(FULL, "1.2.3"), func() -> void: pass)
+	_button(sheet, "Privacy policy").pressed.emit()
+	assert_eq(_opened, ["https://example.com/juego/privacy/"] as Array[String])
+	sheet = _sheet()
+	KitPages.about(sheet, KitGameInfo.from_file(MIN, "1.0.0"), func() -> void: pass)
+	assert_null(_button(sheet, "Privacy policy"))
+
+
 func test_about_without_repo_has_no_source_link() -> void:
 	var sheet := _sheet()
 	KitPages.about(sheet, KitGameInfo.from_file(MIN, "1.0.0"), func() -> void: pass)
