@@ -5,10 +5,9 @@ each game's `CLAUDE.md` and design have the rest. Update or delete this file whe
 
 ## Where each game stands
 
-**2026-12-26:** Acequias 0.1.0 is live on Google Play. Chin 0.1.0 was sent for review with Juan's yes, and goes live by
-itself if approved. Telar 0.1.0 is complete in the Console and NOT sent for review (needs Juan's yes). The three have
-kit v0.11.0 (About links the privacy policy) and their clips on YouTube, unlisted. Then: itch.io, `KitGames`, and the
-studio's home page.
+**2026-12-26:** Acequias and Chin 0.1.0 are live on Google Play. Telar 0.1.0 is in review with Juan's yes, and goes live by
+itself if approved. The three have complete itch.io pages, still DRAFTS (making them public needs Juan's yes; Telar's
+once its Play page works). Then: `KitGames` (More games) in every game, and the studio's home page.
 
 Acequias, Chin and Telar are public on GitHub since 2026-12-25 (`Churrinche-Games/acequias`, `chin`, `telar`),
 with Juan's yes, and the kit's `main` was pushed the same day. Their privacy pages are live
