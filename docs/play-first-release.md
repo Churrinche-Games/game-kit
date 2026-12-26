@@ -89,6 +89,11 @@ still have the older `<W>x<H>-<scene>.png`; change them when their screenshots a
 
 Tick that the store assets were **made with AI**.
 
+In the listing page: **Next**, then "Label assets as created or edited using AI", tick every picture, "Label assets
+and submit", and then **Save**: without that last Save the pictures added by hand are lost. The Play API has no
+desktop screenshots, so those four per language are added here, in the closed "Desktop assets" section. Uploaded
+together they land in any order: upload one at a time, or attach them from the library in order.
+
 Play builds never mention donations; the listing tests in each game check this.
 
 ## 4. The first bundle and release
