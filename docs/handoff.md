@@ -5,9 +5,8 @@ each game's `CLAUDE.md` and design have the rest. Update or delete this file whe
 
 ## Where each game stands
 
-**2026-12-26:** Acequias and Chin 0.1.0 are live on Google Play. Telar 0.1.0 is in review with Juan's yes, and goes live by
-itself if approved. The three have complete itch.io pages, still DRAFTS (making them public needs Juan's yes; Telar's
-once its Play page works). Then: `KitGames` (More games) in every game, and the studio's home page.
+**2026-12-26:** Acequias, Chin and Telar 0.1.0 are live on Google Play and public on itch.io. The studio's home page has
+them in a local commit, not pushed (a push deploys it: needs Juan's yes). Then: `KitGames` (More games) in every game.
 
 Acequias, Chin and Telar are public on GitHub since 2026-12-25 (`Churrinche-Games/acequias`, `chin`, `telar`),
 with Juan's yes, and the kit's `main` was pushed the same day. Their privacy pages are live
