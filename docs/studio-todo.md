@@ -146,7 +146,7 @@ Last reviewed: 2026-11-30.
 - [x] Juan tried the tutorial, sound and music on the web build (2026-12-22): approved.
 - [x] On itch.io (public 2026-12-23), GitHub, and its privacy policy on the site.
 - [x] On Google Play, in production (2026-12-23).
-- [ ] Install it from Play on a phone: music, back button, a half-played board after closing.
+- [x] Installed from Play on Juan's phone (2026-12-26): works and sounds fine.
 - [ ] Add it to `KitGames`, tag the kit, and sync the games so More games lists it.
 - [x] The 10×10 boards (nest 106 on) work on Juan's phone (2026-12-22): they stay.
 
@@ -179,7 +179,7 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
   - [x] Release candidate (2026-12-23): store graphics, screenshots, texts, clip and builds.
   - [x] Android build on Juan's phone (2026-12-25): icon, smoothness and sound are fine, but some slaps felt lost. Now every slap that doesn't count says why.
   - [x] The slaps feel right, progress is kept, the back button is fine (2026-12-25).
-  - [ ] Publish: its `docs/release-checklist.md`, with their OK for each step.
+  - [x] Out on Google Play, itch.io and the site (2026-12-26); Juan installed it from Play: works and sounds fine.
 - [x] Telar: playable version, all twelve weavings, plain shapes and no sound (2026-12-23, `~/src/telar`, local only).
   - [x] Juan played it and saw the art (2026-12-23): taps instead of two buttons, hints that only explain, the llama beside the loom.
   - [x] Sound made with Payada and in the game (2026-12-23): a slow huayno and the loom's effects.
@@ -189,7 +189,7 @@ Designs approved and reviewed 2026-12-22; how they're built: the batch section o
   - [x] The 10×10 cells stay and the store material is approved (Juan, 2026-12-25). Rows and columns made easier to follow; the clip remade, solving by logic.
   - [x] Android build on Juan's phone (2026-12-25): icon, smoothness and sound are fine.
   - [x] Progress kept and the back button: fine (2026-12-25).
-  - [ ] Publish: then its `docs/release-checklist.md`, with their OK for each step.
+  - [x] Out on Google Play, itch.io and the site (2026-12-26); Juan installed it from Play: works and sounds fine.
 - [ ] Sapo: the throw is built (2026-12-23, `~/src/sapo`, local only), with three feels to compare.
   - [x] Juan tried it (2026-12-24): too flat, no reason to go on, the mill belongs in front of the toad. Rebuilt the same day: deep view, a real table's layout, matches against a rival, slow motion.
   - [x] Real 3D and real physics seen as a flat engraving, a real toad, mouths that open, the toad in the middle with four holes behind it (2026-12-24). The throw is fitted to Juan's 36 recorded flicks.

@@ -5,8 +5,10 @@ each game's `CLAUDE.md` and design have the rest. Update or delete this file whe
 
 ## Where each game stands
 
-**2026-12-26:** Acequias, Chin and Telar 0.1.0 are live on Google Play and public on itch.io. The studio's home page has
-them in a local commit, not pushed (a push deploys it: needs Juan's yes). Then: `KitGames` (More games) in every game.
+**2026-12-26:** Acequias, Chin and Telar 0.1.0 are out: Google Play (Juan installed them from there: they work and sound
+fine), itch.io and the studio's home page. Next: More games. `KitGames` lacks Teros, Acequias, Chin and Telar; add them,
+tag the kit, sync the seven games and release an update of each (needs Juan's yes). Bichoku, Moneditas, Comealfajores and
+Teros are on kit v0.8.1 and need `privacy_url` too. After that, Sapo.
 
 Acequias, Chin and Telar are public on GitHub since 2026-12-25 (`Churrinche-Games/acequias`, `chin`, `telar`),
 with Juan's yes, and the kit's `main` was pushed the same day. Their privacy pages are live
