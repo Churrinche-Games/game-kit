@@ -14,18 +14,15 @@ game's `CLAUDE.md` and design have the rest. Update or delete this file when it 
 
 | Game | Version | State |
 |---|---|---|
-| Chin | 0.1.1 | Juan said yes on 2026-12-28: see the note below |
+| Chin | 0.1.1 | published 2026-12-28: itch.io, GitHub, and in Google's review |
 | Bichoku | 0.2.1 | waits |
 | Moneditas | 0.1.2 | waits |
 | Comealfajores, Teros, Acequias, Telar | 0.1.1 | wait |
 
-**Chin:** if `gh release view v0.1.1 -R Churrinche-Games/chin` finds it, it's published. If not, run `publish.mjs` for it again:
-it skips the steps already done.
-
 ## Next, in order
 
-1. **Try More games for real in Chin 0.1.1:** on itch.io, that the button opens the page in a new tab; Juan, on the phone
-   with the update from Google Play, that it opens the browser.
+1. **Juan taps More games on the phone** with Chin 0.1.1 from Google Play: the browser must open the page, without Chin in it.
+   On itch.io it's tested (2026-12-28): it opens in a new tab with the right options.
 2. **Then ask Juan for a yes to publish the other six,** with `publish.mjs` (the `release-game` skill). They want to type the key's
    password only once for the six: one card (file delivery), one command that runs the six and deletes the file at the end.
 3. **Sapo** (below).
