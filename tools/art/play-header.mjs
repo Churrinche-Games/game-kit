@@ -13,7 +13,7 @@ import { PAPER } from "../../addons/churrinche_kit/art/engraving.mjs";
 const KIT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const GODOT = process.env.GODOT ?? "/Applications/Godot.app/Contents/MacOS/Godot";
 const OUT = join(KIT, "docs/brand/play-header-4096x2304.jpg");
-const MAX_BYTES = 1_000_000; // Play's limit, from memory: check it in the Console
+const MAX_BYTES = 2_000_000; // the Console: JPEG or 24-bit PNG, 4096x2304, up to 2 MB
 const W = 2048, H = 1152; // drawing units; the image is twice as big
 const COLUMN = W / 6, ROW = 330;
 
@@ -77,7 +77,7 @@ try {
     execFileSync("sips", ["-s", "format", "jpeg", "-s", "formatOptions", String(quality), png, "--out", OUT], { stdio: "ignore" });
     quality -= 5;
   } while (statSync(OUT).size > MAX_BYTES && quality >= 30);
-  if (statSync(OUT).size > MAX_BYTES) throw new Error("the header doesn't fit in 1 MB");
+  if (statSync(OUT).size > MAX_BYTES) throw new Error("the header doesn't fit in 2 MB");
   console.log(`wrote ${OUT}, ${statSync(OUT).size} bytes, quality ${quality + 5}`);
 } finally {
   rmSync(temp, { recursive: true });

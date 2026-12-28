@@ -25,8 +25,9 @@ Last reviewed: 2026-11-30.
 - [x] GitHub org description: "Small, free, open-source games with Argentine animals."
 - [x] **Sponsorships** turned on in all six public repos (2026-12-21), so the Sponsor button
       shows. A new repo starts with it off: Settings → General → Features.
-- [ ] Google Play developer page: upload the new header, `docs/brand/play-header-4096x2304.jpg` (Juan picked it on
-      2026-12-28; `node tools/art/play-header.mjs` makes it), and fix the description's missing "¡".
+- [x] Google Play developer page: the new header, `docs/brand/play-header-4096x2304.jpg` (made by
+      `node tools/art/play-header.mjs`), and the description's "¡", saved on 2026-12-28. They are set in Play Console →
+      Manage account → Developer account → Play developer profile (header: 4096x2304, up to 2 MB).
 - [ ] Optional: itch.io profile (Edit theme): a short bio with links to the site and GitHub, the
       site's colours, and `docs/brand/banner-1500x500.png` as the header.
 
