@@ -157,6 +157,11 @@ Last reviewed: 2026-11-30.
       `frame` and `spot` from the kit's `art/trace.mjs`. `tests/tools/test_art.sh` must still pass (its
       eye, `part` and `light` may differ slightly from the kit's).
 
+## More games on the site
+
+- [x] The seven games' updates with kit v1.0.0 are published (2026-12-28): Bichoku 0.2.1, Moneditas 0.1.2; Chin,
+      Comealfajores, Teros, Acequias and Telar 0.1.1. Play live after Google's review.
+
 ## The December 2026 batch
 
 **Picking this up? Start with [handoff.md](handoff.md)** (2026-12-25).

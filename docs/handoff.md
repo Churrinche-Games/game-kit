@@ -10,22 +10,12 @@ game's `CLAUDE.md` and design have the rest. Update or delete this file when it 
 - **More games** now opens a page of the site, https://churrinche-games.github.io/mas-juegos/ (live; repo
   `churrinche-games.github.io`, folder `mas-juegos/`), so new games show up without updating the old ones. **Its address and
   its options (`game`, `store`, `lang`) can never change.** No donations there, nor links to the home page. Kit v1.0.0 has it.
-- **Seven updates carry it,** committed locally with their release notes. Juan saw the plan of all seven.
+- **Seven updates carry it,** all published on 2026-12-28 (itch.io, GitHub, and sent to Google Play): Bichoku 0.2.1, Moneditas
+  0.1.2, and Chin, Comealfajores, Teros, Acequias and Telar 0.1.1. Juan confirmed that More games works in Chin on the phone.
 
-| Game | Version | State |
-|---|---|---|
-| Chin | 0.1.1 | published 2026-12-28: itch.io, GitHub, and in Google's review |
-| Bichoku | 0.2.1 | waits |
-| Moneditas | 0.1.2 | waits |
-| Comealfajores, Teros, Acequias, Telar | 0.1.1 | wait |
+## Next
 
-## Next, in order
-
-1. **Juan taps More games on the phone** with Chin 0.1.1 from Google Play: the browser must open the page, without Chin in it.
-   On itch.io it's tested (2026-12-28): it opens in a new tab with the right options.
-2. **Then ask Juan for a yes to publish the other six,** with `publish.mjs` (the `release-game` skill). They want to type the key's
-   password only once for the six: one card (file delivery), one command that runs the six and deletes the file at the end.
-3. **Sapo** (below).
+**Sapo** (below).
 
 ## Working with Juan
 
@@ -74,6 +64,9 @@ node tools/try/web-shots.mjs https://localhost:8003 <out prefix> 140,258 300,262
 
 ## What we learned
 
+- **"cannot find symbol: class Godot" in an Android build** means `android/build/libs` lost Godot's `.aar` files (Bichoku and
+  Moneditas, 2026-12-28). Put them back from the installed templates, then run the release again:
+  `unzip -n ~/Library/Application\ Support/Godot/export_templates/4.7.2.stable/android_source.zip 'libs/*' -d android/build`
 - **Judge feel with Juan's real play.** A simulated finger said Sapo was easy; Juan missed 19 of 24, then
   12 of 12. On the current table their 36 recorded flicks go in 52% of the time (11% before), about 2,000
   points a match; the fox makes about 1,050. That is a replay, not Juan playing the new table.
