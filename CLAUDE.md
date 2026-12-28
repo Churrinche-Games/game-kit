@@ -64,7 +64,7 @@ addons/churrinche_kit/   the runtime addon games vendor
   save/                  SaveStore: versioned JSON save, migrations, broken saves moved aside
   ui/                    KitTheme (Theme from palette slots), KitSheet (modal scrolling panel), KitFireworks (win show)
   i18n/                  KitLanguage (device default es/en, saved override), kit_strings.csv (KIT_* keys)
-  info/                  KitGameInfo (res://game_info.cfg, store flag), KitLinks, KitPages (About, licenses, Feedback, Support, More games), KitGames (the portfolio list)
+  info/                  KitGameInfo (res://game_info.cfg, store flag), KitLinks, KitPages (About, licenses, Feedback, Support), KitGames (the address of the site's More games page)
   sound/                 KitSound: effects (one or several takes) + looping music, separate switches; synth.mjs for released games' old sound
   mobile/                KitMobile: safe area in canvas units, back button
   art/engraving.mjs      the engraving style as a Node library for games' art build scripts (not a Godot resource)

@@ -2,6 +2,13 @@
 
 All releases are semver tags (`vX.Y.Z`). A breaking change bumps the major.
 
+## 1.0.0 — 2026-12-28
+
+- **Breaking:** "More games" opens a page of the studio's site (`KitGames.page_url(slug, store, locale)`), so a
+  new game shows up in the released ones without updating them. `KitGames.ALL`, `KitGames.listed`,
+  `KitPages.has_more_games` and `KitPages.more_games` are gone. In a game's settings:
+  `s.add_link(tr("KIT_MORE_GAMES"), KitGames.page_url(SLUG, build, TranslationServer.get_locale()))`.
+
 ## 0.11.0 — 2026-12-26
 
 - KitPages: About links the privacy policy, from `privacy_url` in `game_info.cfg` (no link without it).

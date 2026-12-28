@@ -147,7 +147,7 @@ Last reviewed: 2026-11-30.
 - [x] On itch.io (public 2026-12-23), GitHub, and its privacy policy on the site.
 - [x] On Google Play, in production (2026-12-23).
 - [x] Installed from Play on Juan's phone (2026-12-26): works and sounds fine.
-- [ ] Add it to `KitGames`, tag the kit, and sync the games so More games lists it.
+- [x] More games: a page of the site lists it, for every game (2026-12-28).
 - [x] The 10×10 boards (nest 106 on) work on Juan's phone (2026-12-22): they stay.
 
 - [ ] With its next kit sync (v0.10.0 or later): delete its `tools/art/trace.mjs` and import `tracer`,

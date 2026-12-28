@@ -146,19 +146,3 @@ func test_licenses_sheet_scrolls_inside_its_area_and_closes() -> void:
 	assert_gt(scroll.get_v_scroll_bar().max_value, scroll.size.y)
 	_button(sheet, "Close").pressed.emit()
 	assert_false(sheet.is_inside_tree())
-
-
-func test_more_games_sheet_has_a_link_per_game() -> void:
-	var sheet := _sheet()
-	KitPages.more_games(sheet, "moneditas", &"play")
-	var texts := _texts(sheet)
-	assert_has(texts, "More games")
-	assert_has(texts, "Bichoku")
-	_button(sheet, "Bichoku").pressed.emit()
-	assert_eq(_opened, ["https://play.google.com/store/apps/details?id=com.churrinche.bichoku"])
-
-
-## Whether a game is listed at all is KitGames' test; here, each released game sees the other.
-func test_has_more_games_with_another_released_game() -> void:
-	assert_true(KitPages.has_more_games("moneditas", &"play"))
-	assert_true(KitPages.has_more_games("bichoku", &"play"))
