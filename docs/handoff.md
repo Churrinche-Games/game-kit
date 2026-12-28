@@ -1,62 +1,59 @@
 # Handoff: the December 2026 batch
 
-Written 2026-12-25, for whoever picks this up next. The checklist is in [studio-todo.md](studio-todo.md);
-each game's `CLAUDE.md` and design have the rest. Update or delete this file when it stops being true.
+Written 2026-12-28, for whoever picks this up next. The checklist is in [studio-todo.md](studio-todo.md); each
+game's `CLAUDE.md` and design have the rest. Update or delete this file when it stops being true.
 
-## Where each game stands
+## Where things stand
 
-**2026-12-26:** Acequias, Chin and Telar 0.1.0 are out: Google Play (Juan installed them from there: they work and sound
-fine), itch.io and the studio's home page. 
+- **Acequias, Chin and Telar 0.1.0 are out:** Google Play, itch.io and the studio's home page. Juan installed them from
+  Google Play: they work and sound fine.
+- **More games** now opens a page of the site, https://churrinche-games.github.io/mas-juegos/ (live; repo
+  `churrinche-games.github.io`, folder `mas-juegos/`), so new games show up without updating the old ones. **Its address and
+  its options (`game`, `store`, `lang`) can never change.** No donations there, nor links to the home page. Kit v1.0.0 has it.
+- **Seven updates carry it,** committed locally with their release notes. Juan saw the plan of all seven.
 
-**2026-12-28, More games:** it opens a page of the site (`/mas-juegos/`, live; its address and options can never change), so
-new games show up without updating the old ones. Kit v1.0.0 is tagged locally, not pushed. The seven games have it, with
-release notes, committed locally: Bichoku 0.2.1, Moneditas 0.1.2, the others 0.1.1. Publishing them needs Juan's yes to the
-plan (`publish.mjs`). A new game: a row at the top of the page (the site's README). After that, Sapo.
+| Game | Version | State |
+|---|---|---|
+| Chin | 0.1.1 | Juan said yes on 2026-12-28: see the note below |
+| Bichoku | 0.2.1 | waits |
+| Moneditas | 0.1.2 | waits |
+| Comealfajores, Teros, Acequias, Telar | 0.1.1 | wait |
 
-Acequias, Chin and Telar are public on GitHub since 2026-12-25 (`Churrinche-Games/acequias`, `chin`, `telar`),
-with Juan's yes, and the kit's `main` was pushed the same day. Their privacy pages are live
-on the site since the same day. No store has them yet: next is Google Play, one game at a time, Acequias first.
-Sapo has no GitHub repo. Pushing needs Juan's
-yes, each time.
+**Chin:** if `gh release view v0.1.1 -R Churrinche-Games/chin` finds it, it's published. If not, run `publish.mjs` for it again:
+it skips the steps already done.
 
-| Game | Repo, commit | State | Waiting for |
-|---|---|---|---|
-| Acequias | `~/src/acequias`, `main` `d6417a4` | release candidate | Google Play (its checklist, step 3) |
-| Chin | `~/src/chin`, `main` `70d1cb9` | release candidate; the slap changed on 2026-12-25 | Google Play (its checklist, step 3) |
-| Telar | `~/src/telar`, `main` `cf59694` | release candidate; rules, art, sound and icon approved | Google Play (its checklist, step 3) |
-| Sapo | `~/src/sapo`, branch **`engraved-look`** `35188bc` | only the throw and a match | the answers below |
+## Next, in order
 
-Juan ran the Android builds of Acequias, Chin and Telar on their phone (2026-12-25): icons, smoothness and
-sound are fine.
+1. **Try More games for real in Chin 0.1.1:** on itch.io, that the button opens the page in a new tab; Juan, on the phone
+   with the update from Google Play, that it opens the browser.
+2. **Then ask Juan for a yes to publish the other six,** with `publish.mjs` (the `release-game` skill). They want to type the key's
+   password only once for the six: one card (file delivery), one command that runs the six and deletes the file at the end.
+3. **Sapo** (below).
 
-## What Juan has to answer
+## Working with Juan
 
-**Acequias, Chin and Telar:** the phone test passed (2026-12-25): icons, smoothness, sound, progress kept,
-back button, and Chin's slaps, which now always get an answer. Next: Juan's yes to publish, step by step.
-`build/android/chin.aab` and `telar.aab` are from before the last changes: the release build replaces them.
+- Push, publish, send for review and spend only with a yes, each time. End a question like that in its own paragraph.
+- Routine boxes of the Play Console (policies, export laws, IARC): tick them; new terms: ask.
+- **A Play commit through the API sends everything waiting to review.** `listing.mjs` stops unless `--review`; for a new app
+  use it only while the Console says the review is locked ([play-first-release.md](play-first-release.md)).
+- The Play Console and itch.io are signed in, in the T3 browser. In the Console, small arrows open the closed sections, and
+  pop-ups can cover a button: check on a fresh page that a save stuck.
+- A new itch.io page: copy Teros' settings; the description comes from the game's `docs/store/itch.md`.
 
-**Telar,** settled on 2026-12-25: the 10×10 cells stay, and Juan approved the store material and the remade clip's pace (it solves its paño by logic). Changed the same day, after they played: the llama wears the cloth in progress; rows and columns
-are easier to follow (bands behind the numbers, clearer lines, the finger's whole row and column lit); long
-titles shrink instead of being cut. Juan finds the rows and columns "a little better"; if they come up again, carry the
-bands on faintly across the board. `build/android/telar.aab` is from
-before them: the release build replaces that file.
+## Sapo: `~/src/sapo`, branch `engraved-look` (`35188bc`), no GitHub repo
+
+Only the throw and a match against a rival. Design and playtest decisions:
+`docs/superpowers/specs/2026-12-23-sapo-design.md` ("First try on a phone").
 
 **Sapo** (Juan hasn't played `35188bc`, the table with the toad in the middle)
 1. Does the new table feel fair, the rival included?
 2. When a match ends, do they want another? This decides whether the full game is built.
 3. Is the engraved look the final one? They like it, but haven't said so outright.
 
-## What comes next
-
-- **Acequias, Chin, Telar:** once the phone test is fine, follow each `docs/release-checklist.md`, with
-  Juan's yes for each step. The first Play release goes by [play-first-release.md](play-first-release.md).
-- **Sapo,** if the answers are yes: merge `engraved-look` into `main`; balance the points from real
-  throws; design the full game (several rivals, challenges, screens) and get it approved; then the
-  toad's gulp and blink, the vine, the rivals' portraits, music, icon and store material. Its few sounds
-  are a first version, not approved.
-- **Before Sapo is released,** remove `_note()` from `src/screen/try_page.gd`: it sends every flick to
-  the test server.
-- Small cleanup: the faces "startled" and "lament" in Chin's `tools/art/rivals.mjs` aren't used.
+If the answers are yes: merge `engraved-look` into `main`; balance the points from real throws; design the full game (several
+rivals, challenges, screens) and get it approved; then the toad's gulp and blink, the vine, the rivals' portraits, music,
+icon and store material. Its few sounds are a first version, not approved. **Before it is released,** remove `_note()` from
+`src/screen/try_page.gd`: it sends every flick to the test server. It needs kit v1.0.0 (see the CHANGELOG).
 
 ## Putting a game on Juan's phone
 
